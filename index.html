@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="fr" class="scroll-smooth">
 <head>
@@ -46,8 +47,9 @@
 
     <style>
         .hero-bg {
-            background-image: linear-gradient(to bottom, rgba(9, 74, 117, 0.58), rgba(15, 23, 42, 0.72)),
-                              url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+            background-image: linear-gradient(to bottom, rgba(9, 74, 117, 0.52), rgba(15, 23, 42, 0.72)),
+                              url('image1.avif'),
+                              url('https://placehold.co/1920x1080/094A75/FFFFFF?text=Sousse+Horizon+Excursions');
             background-size: cover;
             background-position: center;
         }
@@ -87,6 +89,7 @@
                     <a href="#accueil" class="hover:text-terracotta transition-colors" data-i18n="nav_home">Accueil</a>
                     <a href="#excursions" class="hover:text-terracotta transition-colors" data-i18n="nav_excursions">Excursions</a>
                     <a href="#guide" class="hover:text-terracotta transition-colors" data-i18n="nav_guide">Votre Guide</a>
+                    <a href="#galerie" class="hover:text-terracotta transition-colors" data-i18n="nav_gallery">Galerie</a>
                     <a href="#avis" class="hover:text-terracotta transition-colors" data-i18n="nav_reviews">Avis</a>
                     <a href="#faq" class="hover:text-terracotta transition-colors" data-i18n="nav_faq">Infos & FAQ</a>
                 </nav>
@@ -123,6 +126,7 @@
             <a href="#accueil" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_home">Accueil</a>
             <a href="#excursions" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_excursions">Excursions</a>
             <a href="#guide" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_guide">Votre Guide</a>
+            <a href="#galerie" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_gallery">Galerie</a>
             <a href="#avis" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_reviews">Avis</a>
             <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_faq">Infos & FAQ</a>
             <button onclick="openReservationModal()" class="w-full mt-2 bg-terracotta text-white font-semibold py-3 rounded-xl shadow-md" data-i18n="btn_book_now">Réserver une excursion</button>
@@ -203,6 +207,9 @@
                 <button data-category="tradition" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-sand-dark/50 hover:border-terracotta" data-i18n="filter_tradition">
                     Tradition
                 </button>
+                <button data-category="culture" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-sand-dark/50 hover:border-terracotta" data-i18n="filter_culture">
+                    Culture & Circuits
+                </button>
             </div>
 
             <!-- Grille dynamique des Excursions -->
@@ -219,9 +226,9 @@
                 <!-- Visuel -->
                 <div class="relative">
                     <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-sand">
-                        <img src="https://images.unsplash.com/photo-1589394815804-964ed0be2eb5?auto=format&fit=crop&w=1000&q=80" 
-                             onerror="this.src='https://placehold.co/800x600/0E6BA8/FFFFFF?text=Sousse+Horizon'"
-                             alt="Sousse et la côte tunisienne" class="w-full h-80 sm:h-96 object-cover">
+                        <img src="image2.avif" 
+                             onerror="this.src='https://placehold.co/800x600/0E6BA8/FFFFFF?text=Pause+The+Sousse'"
+                             alt="Pause thé conviviale avec le guide à Sousse" class="w-full h-80 sm:h-96 object-cover">
                     </div>
                     <div class="absolute -bottom-5 -right-5 bg-terracotta text-white p-5 rounded-2xl shadow-lg hidden sm:block">
                         <p class="font-serif text-2xl font-bold">100%</p>
@@ -268,6 +275,23 @@
                         </div>
                     </div>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4b. Nouvelle Section Galerie Photos Interactive (Lightbox) -->
+    <section id="galerie" class="py-20 bg-sand-light border-b border-sand-dark/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-terracotta font-semibold text-sm uppercase tracking-widest" data-i18n="gal_eyebrow">Souvenirs de Sousse</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-turquoise-dark mt-2 mb-4" data-i18n="gal_title">Galerie Photos</h2>
+                <p class="text-slate-600 text-base sm:text-lg" data-i18n="gal_subtitle">
+                    Découvrez nos plus beaux moments entre oliveraies, forêts de Kalaa Kebira, ferme locale et lagune aux flamants roses. Cliquez sur une photo pour l'agrandir.
+                </p>
+            </div>
+
+            <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Injecté par JavaScript -->
             </div>
         </div>
     </section>
@@ -345,8 +369,8 @@
                     <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider" data-i18n="footer_contact">Contact</h4>
                     <ul class="space-y-2.5 text-sm">
                         <li class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-terracotta"></i> <span>Sousse & Port El Kantaoui, Tunisie</span></li>
-                        <li class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-green-400"></i> <span>+216 50 000 000</span></li>
-                        <li class="flex items-center gap-3"><i class="fa-regular fa-envelope text-terracotta"></i> <span>contact@soussehorizon.tn</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-green-400"></i> <span>+216 20 910 674</span></li>
+                        <li class="flex items-center gap-3"><i class="fa-regular fa-envelope text-terracotta"></i> <span>contact@soussehorizon.com</span></li>
                     </ul>
                 </div>
             </div>
@@ -467,13 +491,37 @@
         </div>
     </div>
 
+    <!-- 9. Lightbox Galerie Photos -->
+    <div id="lightbox-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-950/92 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
+        <button onclick="closeLightbox()" aria-label="Fermer" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors z-10">
+            <i class="fa-solid fa-xmark text-xl"></i>
+        </button>
+
+        <button onclick="changeLightbox(-1)" aria-label="Précédent" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors z-10">
+            <i class="fa-solid fa-chevron-left text-lg"></i>
+        </button>
+
+        <div class="max-w-5xl w-full flex flex-col items-center">
+            <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto max-w-full rounded-2xl shadow-2xl object-contain border border-white/10">
+            <div class="mt-4 text-center">
+                <p id="lightbox-caption" class="text-white font-serif text-lg sm:text-xl"></p>
+                <p id="lightbox-counter" class="text-sand/80 text-xs mt-1"></p>
+            </div>
+        </div>
+
+        <button onclick="changeLightbox(1)" aria-label="Suivant" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors z-10">
+            <i class="fa-solid fa-chevron-right text-lg"></i>
+        </button>
+    </div>
+
     <!-- JavaScript Trilingue (FR / EN / DE) & Logique Applicative -->
     <script>
-        const GUIDE_WHATSAPP = "21650000000";
+        const GUIDE_WHATSAPP = "21620910674";
         const EUR_TO_TND = 3.35;
 
         let currentLang = 'fr';
         let selectedCategory = 'all';
+        let currentLightboxIndex = 0;
 
         // Dictionnaire complet FR / EN / DE
         const i18n = {
@@ -481,6 +529,7 @@
                 nav_home: "Accueil",
                 nav_excursions: "Excursions",
                 nav_guide: "Votre Guide",
+                nav_gallery: "Galerie",
                 nav_reviews: "Avis",
                 nav_faq: "Infos & FAQ",
                 btn_book: "Réserver",
@@ -500,6 +549,7 @@
                 filter_quad: "Quad & Aventure",
                 filter_nature: "Nature & Animaux",
                 filter_tradition: "Tradition",
+                filter_culture: "Culture & Circuits",
                 card_from: "À partir de",
                 card_per_person: "/ pers.",
                 guide_badge: "Local & Certifié",
@@ -514,6 +564,9 @@
                 feat3_desc: "Sorties privées ou en petit comité.",
                 feat4_title: "Paiement sur place",
                 feat4_desc: "Annulation gratuite jusqu'à 24h avant.",
+                gal_eyebrow: "Souvenirs de Sousse",
+                gal_title: "Galerie Photos",
+                gal_subtitle: "Découvrez nos plus beaux moments entre oliveraies, forêts de Kalaa Kebira, ferme locale et lagune aux flamants roses. Cliquez sur une photo pour l'agrandir.",
                 rev_eyebrow: "Témoignages",
                 rev_title: "Ils ont exploré Sousse avec nous",
                 faq_eyebrow: "Questions fréquentes",
@@ -558,6 +611,7 @@
                 nav_home: "Home",
                 nav_excursions: "Excursions",
                 nav_guide: "Your Guide",
+                nav_gallery: "Gallery",
                 nav_reviews: "Reviews",
                 nav_faq: "Info & FAQ",
                 btn_book: "Book Now",
@@ -577,6 +631,7 @@
                 filter_quad: "Quad & Adventure",
                 filter_nature: "Nature & Animals",
                 filter_tradition: "Tradition",
+                filter_culture: "Culture & Tours",
                 card_from: "From",
                 card_per_person: "/ person",
                 guide_badge: "Local & Certified",
@@ -591,6 +646,9 @@
                 feat3_desc: "Private or small-group experiences.",
                 feat4_title: "Pay on Arrival",
                 feat4_desc: "Free cancellation up to 24h before.",
+                gal_eyebrow: "Memories of Sousse",
+                gal_title: "Photo Gallery",
+                gal_subtitle: "Explore our best moments across olive groves, Kalaa Kebira forests, the local farm, and the flamingo lagoon. Click any photo to zoom.",
                 rev_eyebrow: "Testimonials",
                 rev_title: "What travelers say about us",
                 faq_eyebrow: "FAQ",
@@ -635,6 +693,7 @@
                 nav_home: "Startseite",
                 nav_excursions: "Ausflüge",
                 nav_guide: "Ihr Guide",
+                nav_gallery: "Galerie",
                 nav_reviews: "Bewertungen",
                 nav_faq: "Infos & FAQ",
                 btn_book: "Buchen",
@@ -654,6 +713,7 @@
                 filter_quad: "Quad & Abenteuer",
                 filter_nature: "Natur & Tiere",
                 filter_tradition: "Tradition",
+                filter_culture: "Kultur & Touren",
                 card_from: "Ab",
                 card_per_person: "/ Pers.",
                 guide_badge: "Lokal & Zertifiziert",
@@ -668,18 +728,21 @@
                 feat3_desc: "Private Touren oder kleine Runden.",
                 feat4_title: "Zahlung vor Ort",
                 feat4_desc: "Kostenlose Stornierung bis 24h vorher.",
+                gal_eyebrow: "Eindrücke aus Sousse",
+                gal_title: "Fotogalerie",
+                gal_subtitle: "Entdecken Sie unsere schönsten Momente zwischen Olivenhainen, den Wäldern von Kalaa Kebira, dem Bauernhof und der Flamingolagune.",
                 rev_eyebrow: "Bewertungen",
-                rev_title: "Das sagen unsere Gäste",
+                rev_title: "Das sagen unsere Reisenden",
                 faq_eyebrow: "Häufige Fragen",
                 faq_title: "Gut zu wissen vor dem Start",
-                cta_title: "Bereit für Ihr Sousse-Abenteuer?",
-                cta_subtitle: "Buchen Sie in 30 Sekunden und erhalten Sie eine schnelle Bestätigung per WhatsApp.",
+                cta_title: "Bereit für Ihr Abenteuer in Sousse?",
+                cta_subtitle: "Buchen Sie Ihren Termin in 30 Sekunden und erhalten Sie eine direkte Bestätigung per WhatsApp.",
                 cta_btn: "Jetzt buchen",
-                footer_desc: "Ihr vertrauenswürdiger Guide in Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira und Hergla.",
+                footer_desc: "Ihr vertrauenswürdiger lokaler Guide in Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira und Hergla.",
                 footer_links: "Navigation",
                 footer_contact: "Kontakt",
                 footer_rights: "Alle Rechte vorbehalten.",
-                modal_title: "Ausflug buchen",
+                modal_title: "Ihren Ausflug buchen",
                 modal_subtitle: "Zahlung vor Ort • Kostenlose Stornierung 24h vorher",
                 label_activity: "Ausflug *",
                 label_date: "Wunschdatum *",
@@ -689,12 +752,12 @@
                 slot_sunset: "Sonnenuntergang (17:00 Uhr)",
                 label_adults: "Erwachsene (12+ J.)",
                 label_children: "Kinder (-50%)",
-                label_total: "Geschätzter Preis:",
+                label_total: "Geschätzter Gesamtpreis:",
                 label_name: "Vollständiger Name *",
                 label_hotel: "Hotel in Sousse / Port El Kantaoui *",
                 btn_generate_wa: "WhatsApp-Nachricht erstellen",
                 confirm_title: "Nachricht bereit!",
-                confirm_desc: "Überprüfen Sie die Zusammenfassung und klicken Sie auf den Button, um sie per WhatsApp zu senden.",
+                confirm_desc: "Prüfen Sie die Zusammenfassung unten und klicken Sie auf den Button, um sie direkt an Ihren Guide auf WhatsApp zu senden.",
                 btn_send_wa: "Auf WhatsApp senden",
                 btn_edit: "Bearbeiten",
                 wa_greeting: "Hallo Sousse Horizon Excursions! 👋\nIch möchte gerne einen Ausflug buchen:",
@@ -702,44 +765,44 @@
                 wa_date: "Datum",
                 wa_slot: "Uhrzeit",
                 wa_guests: "Teilnehmer",
-                wa_adults: "Erwachsene(r)",
+                wa_adults: "Erwachsene",
                 wa_children: "Kind(er)",
-                wa_total: "Gesamtpreis",
+                wa_total: "Geschätzter Preis",
                 wa_name: "Name",
                 wa_hotel: "Hotel (Abholung)"
             }
         };
 
-        // Catalogue d'excursions 100% Sousse (trilingue)
+        // Catalogue des excursions (images à la racine du dépôt GitHub)
         const excursions = [
             {
                 id: 'quad-coast',
                 category: 'quad',
                 priceEur: 45,
-                image: 'https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=800&q=80',
-                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+Sousse',
+                image: 'image1.avif',
+                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+Oliveraies+Sousse',
                 fr: {
-                    title: "Excursion en Quad : Côte & Oliveraies",
+                    title: "Excursion en Quad (Oliveraies & Vue Mer)",
                     location: "Sousse & Port El Kantaoui",
                     duration: "2h à 3h",
                     badge: "Populaire",
-                    desc: "Parcourez les pistes côtières et les oliveraies autour de Port El Kantaoui et Sousse. Sensations garanties et vues superbes sur la Méditerranée.",
+                    desc: "Parcourez les pistes entre les oliveraies autour de Port El Kantaoui et Sousse avec des vues panoramiques superbes sur la Méditerranée.",
                     included: ["Quad 300cc", "Casque & lunettes", "Transfert hôtel"]
                 },
                 en: {
-                    title: "Quad Excursion: Coast & Olive Groves",
+                    title: "Quad Excursion (Olive Groves & Sea View)",
                     location: "Sousse & Port El Kantaoui",
                     duration: "2h to 3h",
                     badge: "Popular",
-                    desc: "Ride along scenic coastal tracks and ancient olive groves near Port El Kantaoui and Sousse. Great thrills with Mediterranean views.",
+                    desc: "Ride along scenic tracks through ancient olive groves near Port El Kantaoui and Sousse with sweeping Mediterranean views.",
                     included: ["300cc Quad", "Helmet & goggles", "Hotel pickup"]
                 },
                 de: {
-                    title: "Quad-Ausflug: Küste & Olivenhaine",
+                    title: "Quad-Ausflug (Olivenhaine & Meerblick)",
                     location: "Sousse & Port El Kantaoui",
                     duration: "2–3 Std.",
                     badge: "Beliebt",
-                    desc: "Fahren Sie über Küstenpisten und durch Olivenhaine rund um Port El Kantaoui und Sousse. Fahrspaß und traumhafter Meerblick.",
+                    desc: "Fahren Sie durch Olivenhaine rund um Port El Kantaoui und Sousse mit traumhaftem Panoramablick auf das Mittelmeer.",
                     included: ["300ccm Quad", "Helm & Brille", "Hoteltransfer"]
                 }
             },
@@ -747,8 +810,8 @@
                 id: 'quad-forest',
                 category: 'quad',
                 priceEur: 50,
-                image: 'https://images.unsplash.com/photo-1519904981063-b0cf448d479e?auto=format&fit=crop&w=800&q=80',
-                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Quad+Kalaa+Kebira',
+                image: 'image2.avif',
+                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Quad+Foret+Sousse',
                 fr: {
                     title: "Balade en Quad en Forêt",
                     location: "Forêt de Kalaa Kebira (Sousse)",
@@ -775,98 +838,224 @@
                 }
             },
             {
-                id: 'camel-farm',
+                id: 'camel-carriage-lagoon',
                 category: 'nature',
-                priceEur: 35,
-                image: 'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80',
-                fallback: 'https://placehold.co/800x500/E0C9B2/094A75?text=Camel+%26+Farm',
+                priceEur: 42,
+                image: 'image3.avif',
+                fallback: 'https://placehold.co/800x500/E0C9B2/094A75?text=Chameau+%26+Caleche',
                 fr: {
-                    title: "Chameau & Visite d'une Ferme Locale",
-                    location: "Campagne de Sousse / Hergla",
-                    duration: "3h30",
-                    badge: "Authentique",
-                    desc: "Balade paisible à dos de chameau suivie d'une visite de ferme locale : dégustation d'huile d'olive fraîche, pain tabouna chaud et thé à la menthe.",
-                    included: ["Balade à chameau", "Dégustation terroir", "Transfert hôtel"]
+                    title: "Chameau & Calèche à la Lagune",
+                    location: "Lagune de Sousse / Hergla",
+                    duration: "2h30 à 3h",
+                    badge: "Famille",
+                    desc: "Une sortie paisible combinant balade à dos de dromadaire et promenade en calèche traditionnelle le long de la lagune.",
+                    included: ["Dromadaire & calèche", "Arrêt photo", "Transfert hôtel"]
                 },
                 en: {
-                    title: "Camel Ride & Local Farm Visit",
-                    location: "Sousse Countryside / Hergla",
-                    duration: "3h30",
-                    badge: "Authentic",
-                    desc: "Peaceful camel ride followed by an authentic local farm visit: taste fresh olive oil, warm tabouna bread, and traditional mint tea.",
-                    included: ["Camel ride", "Farm tasting", "Hotel pickup"]
+                    title: "Camel Ride & Carriage by the Lagoon",
+                    location: "Sousse Lagoon / Hergla",
+                    duration: "2h30 to 3h",
+                    badge: "Family",
+                    desc: "A relaxing outing combining a gentle camel ride and a traditional horse-drawn carriage ride along the peaceful lagoon.",
+                    included: ["Camel & carriage", "Photo stops", "Hotel pickup"]
                 },
                 de: {
-                    title: "Kamelreiten & Bauernhofbesuch",
-                    location: "Umland von Sousse / Hergla",
-                    duration: "3,5 Std.",
-                    badge: "Authentisch",
-                    desc: "Entspannter Kamelritt und Besuch eines lokalen Bauernhofs mit Verkostung von Olivenöl, warmem Tabouna-Brot und Minztee.",
-                    included: ["Kamelritt", "Verkostung", "Hoteltransfer"]
+                    title: "Kamelritt & Kutschfahrt an der Lagune",
+                    location: "Lagune von Sousse / Hergla",
+                    duration: "2,5–3 Std.",
+                    badge: "Familie",
+                    desc: "Ein entspannter Ausflug mit Kamelritt und traditioneller Pferdekutschfahrt entlang der ruhigen Lagune.",
+                    included: ["Kamel & Kutsche", "Fotostopps", "Hoteltransfer"]
                 }
             },
             {
-                id: 'horse-sunset',
-                category: 'nature',
-                priceEur: 40,
-                image: 'https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?auto=format&fit=crop&w=800&q=80',
-                fallback: 'https://placehold.co/800x500/094A75/FFFFFF?text=Horse+Riding+Sousse',
-                fr: {
-                    title: "Balades à Cheval (Plage ou Campagne)",
-                    location: "Sousse & Hammam Sousse",
-                    duration: "1h30 à 2h",
-                    badge: "Coucher de soleil",
-                    desc: "Galopez ou promenez-vous au pas sur la plage au coucher du soleil ou à travers les sentiers de campagne. Idéal débutants et confirmés.",
-                    included: ["Cheval adapté", "Bombe incluse", "Photos souvenirs"]
-                },
-                en: {
-                    title: "Horseback Riding (Beach or Countryside)",
-                    location: "Sousse & Hammam Sousse",
-                    duration: "1h30 to 2h",
-                    badge: "Sunset",
-                    desc: "Enjoy a magical ride along the golden beach at sunset or through peaceful countryside paths. Suitable for beginners and experienced riders.",
-                    included: ["Trained horse", "Safety helmet", "Souvenir photos"]
-                },
-                de: {
-                    title: "Reiten (Strand oder Landschaft)",
-                    location: "Sousse & Hammam Sousse",
-                    duration: "1,5–2 Std.",
-                    badge: "Sonnenuntergang",
-                    desc: "Ein magischer Ausritt am Strand bei Sonnenuntergang oder über ruhige Feldwege. Für Anfänger und erfahrene Reiter geeignet.",
-                    included: ["Passendes Pferd", "Reithelm", "Erinnerungsfotos"]
-                }
-            },
-            {
-                id: 'medina-culture',
+                id: 'farm-ostriches',
                 category: 'tradition',
-                priceEur: 38,
-                image: 'https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&fit=crop&w=800&q=80',
-                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Medina+de+Sousse',
+                priceEur: 35,
+                image: 'image4.avif',
+                fallback: 'https://placehold.co/800x500/094A75/FFFFFF?text=Ferme+Locale+Sousse',
                 fr: {
-                    title: "Médina de Sousse & Port El Kantaoui",
-                    location: "Centre historique de Sousse",
-                    duration: "3h30 (Privé)",
-                    badge: "Culture",
-                    desc: "Visite guidée privée des remparts, souks colorés et ruelles classées UNESCO de la Médina de Sousse, suivie d'une balade à Port El Kantaoui.",
-                    included: ["Guide privé", "Pâtisseries locales", "Transfert hôtel"]
+                    title: "Visite d'une Ferme Locale & Autruches",
+                    location: "Campagne de Sousse",
+                    duration: "2h30",
+                    badge: "Authentique",
+                    desc: "Découvrez une ferme traditionnelle : rencontre avec les autruches, dégustation d'huile d'olive fraîche, pain tabouna chaud et thé à la menthe.",
+                    included: ["Visite guidée", "Dégustation terroir", "Transfert hôtel"]
                 },
                 en: {
-                    title: "Sousse Medina & Port El Kantaoui",
-                    location: "Historic Center of Sousse",
-                    duration: "3h30 (Private)",
-                    badge: "Culture",
-                    desc: "Private guided tour of Sousse Medina's UNESCO ramparts, colorful souks, and hidden alleys, ending with a stroll in Port El Kantaoui.",
-                    included: ["Private guide", "Local pastries", "Hotel pickup"]
+                    title: "Local Farm Visit & Ostriches",
+                    location: "Sousse Countryside",
+                    duration: "2h30",
+                    badge: "Authentic",
+                    desc: "Visit a traditional local farm: meet the ostriches and enjoy fresh olive oil tasting, warm tabouna bread, and mint tea.",
+                    included: ["Guided visit", "Local tasting", "Hotel pickup"]
                 },
                 de: {
-                    title: "Medina von Sousse & Port El Kantaoui",
-                    location: "Altstadt von Sousse",
-                    duration: "3,5 Std. (Privat)",
-                    badge: "Kultur",
-                    desc: "Private Führung durch die UNESCO-Medina von Sousse, bunte Souks und Gassen, gefolgt von einem Spaziergang in Port El Kantaoui.",
-                    included: ["Privater Guide", "Tunesisches Gebäck", "Hoteltransfer"]
+                    title: "Bauernhofbesuch & Strauße",
+                    location: "Umland von Sousse",
+                    duration: "2,5 Std.",
+                    badge: "Authentisch",
+                    desc: "Besuchen Sie einen traditionellen Bauernhof: Strauße aus nächster Nähe, Olivenölverkostung, warmes Tabouna-Brot und Minztee.",
+                    included: ["Führung", "Verkostung", "Hoteltransfer"]
+                }
+            },
+            {
+                id: 'quad-flamingos',
+                category: 'quad',
+                priceEur: 55,
+                image: 'image5.avif',
+                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+%26+Flamants+Roses',
+                fr: {
+                    title: "Combo Quad, Flamants Roses & Lagune",
+                    location: "Lagune de Sousse / Hergla",
+                    duration: "3h",
+                    badge: "Best-seller",
+                    desc: "Pilotez votre quad jusqu'à la lagune sauvage pour une pause photo inoubliable face aux flamants roses et aux paysages préservés.",
+                    included: ["Quad 300cc", "Pause flamants roses", "Transfert hôtel"]
+                },
+                en: {
+                    title: "Quad, Flamingos & Lagoon Combo",
+                    location: "Sousse Lagoon / Hergla",
+                    duration: "3h",
+                    badge: "Best-seller",
+                    desc: "Ride your quad all the way to the wild lagoon for an unforgettable photo stop overlooking pink flamingos and serene waters.",
+                    included: ["300cc Quad", "Flamingo stop", "Hotel pickup"]
+                },
+                de: {
+                    title: "Kombi Quad, Flamingos & Lagune",
+                    location: "Lagune von Sousse / Hergla",
+                    duration: "3 Std.",
+                    badge: "Bestseller",
+                    desc: "Fahren Sie mit dem Quad zur wilden Lagune und genießen Sie einen unvergesslichen Fotostopp mit Blick auf die rosa Flamingos.",
+                    included: ["300ccm Quad", "Flamingo-Stopp", "Hoteltransfer"]
+                }
+            },
+            {
+                id: 'camel-forest-tea',
+                category: 'nature',
+                priceEur: 38,
+                image: 'image6.avif',
+                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Dromadaire+%26+The',
+                fr: {
+                    title: "Dromadaire en Forêt & Pause Thé",
+                    location: "Forêt de Kalaa Kebira (Sousse)",
+                    duration: "2h30",
+                    badge: "Détente",
+                    desc: "Balade à dos de dromadaire à l'ombre des pins suivie d'une pause thé à la menthe et pâtisseries locales dans une ambiance chaleureuse.",
+                    included: ["Balade dromadaire", "Thé & pâtisseries", "Transfert hôtel"]
+                },
+                en: {
+                    title: "Forest Camel Ride & Tea Break",
+                    location: "Kalaa Kebira Forest (Sousse)",
+                    duration: "2h30",
+                    badge: "Relax",
+                    desc: "Enjoy a peaceful camel ride under the shade of pine trees followed by traditional mint tea and Tunisian pastries.",
+                    included: ["Camel ride", "Tea & pastries", "Hotel pickup"]
+                },
+                de: {
+                    title: "Kamelritt im Wald & Teepause",
+                    location: "Wald von Kalaa Kebira (Sousse)",
+                    duration: "2,5 Std.",
+                    badge: "Entspannung",
+                    desc: "Genießen Sie einen ruhigen Kamelritt im Schatten der Pinien, gefolgt von traditionellem Minztee und tunesischem Gebäck.",
+                    included: ["Kamelritt", "Tee & Gebäck", "Hoteltransfer"]
+                }
+            },
+            {
+                id: 'el-jem',
+                category: 'culture',
+                priceEur: 65,
+                image: 'el-jem.jpg',
+                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Amphitheatre+El+Jem',
+                fr: {
+                    title: "Excursion à l'Amphithéâtre d'El Jem",
+                    location: "Départ de Sousse • El Jem",
+                    duration: "Demi-journée (4h30)",
+                    badge: "Incontournable",
+                    desc: "Découvrez l'un des plus grands amphithéâtres romains au monde, classé à l'UNESCO. Visite des arènes, des galeries souterraines et du musée archéologique.",
+                    included: ["Transport climatisé", "Guide local", "Transfert hôtel"]
+                },
+                en: {
+                    title: "El Jem Roman Amphitheatre Excursion",
+                    location: "From Sousse • El Jem",
+                    duration: "Half-day (4h30)",
+                    badge: "Must-See",
+                    desc: "Explore one of the largest and best-preserved Roman amphitheatres in the world, a UNESCO World Heritage site, including the underground galleries.",
+                    included: ["A/C Transport", "Local guide", "Hotel pickup"]
+                },
+                de: {
+                    title: "Ausflug zum Amphitheater von El Jem",
+                    location: "Ab Sousse • El Jem",
+                    duration: "Halbtagestour (4,5 Std.)",
+                    badge: "Highlight",
+                    desc: "Entdecken Sie eines der größten römischen Amphitheater der Welt (UNESCO-Weltkulturerbe), inklusive der unterirdischen Galerien und des Museums.",
+                    included: ["Klimatisierter Transfer", "Lokaler Guide", "Hotelabholung"]
+                }
+            },
+            {
+                id: 'carthage-sidi-bou-said',
+                category: 'culture',
+                priceEur: 89,
+                image: 'carthage-sidi-bou-said.jpg',
+                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Carthage+%26+Sidi+Bou+Said',
+                fr: {
+                    title: "Circuit Carthage & Sidi Bou Saïd",
+                    location: "Départ de Sousse • Tunis",
+                    duration: "Journée complète",
+                    badge: "Best-seller",
+                    desc: "Une journée à travers 2 000 ans d'histoire : les ruines antiques de Carthage suivies de la magie des ruelles bleues et blanches de Sidi Bou Saïd face à la mer.",
+                    included: ["Transport privé A/R", "Temps libre Sidi Bou Saïd", "Transfert hôtel"]
+                },
+                en: {
+                    title: "Carthage & Sidi Bou Saïd Full-Day Tour",
+                    location: "From Sousse • Tunis",
+                    duration: "Full Day",
+                    badge: "Best-seller",
+                    desc: "Travel through 2,000 years of history: explore the ancient ruins of Carthage and stroll the iconic blue-and-white streets of Sidi Bou Saïd overlooking the sea.",
+                    included: ["Private A/C transport", "Free time in Sidi Bou Saïd", "Hotel pickup"]
+                },
+                de: {
+                    title: "Tagesausflug Karthago & Sidi Bou Saïd",
+                    location: "Ab Sousse • Tunis",
+                    duration: "Ganztagestour",
+                    badge: "Bestseller",
+                    desc: "Eine Reise durch 2.000 Jahre Geschichte: die antiken Ruinen von Karthago und die berühmten blau-weißen Gassen von Sidi Bou Saïd mit Meerblick.",
+                    included: ["Privater Transfer", "Freizeit in Sidi Bou Saïd", "Hotelabholung"]
                 }
             }
+        ];
+
+        // Galerie photo interactive (images uploadées à la racine de GitHub)
+        const galleryItems = [
+            { src: 'image1.avif', fr: "Excursion à Sousse", en: "Excursion in Sousse", de: "Ausflug in Sousse" },
+            { src: 'image2.avif', fr: "Aventure & Nature", en: "Adventure & Nature", de: "Abenteuer & Natur" },
+            { src: 'image3.avif', fr: "Paysages de Sousse", en: "Sousse Landscapes", de: "Landschaften von Sousse" },
+            { src: 'image4.avif', fr: "Découverte locale", en: "Local Discovery", de: "Lokale Entdeckung" },
+            { src: 'image5.avif', fr: "Balade en plein air", en: "Outdoor Ride", de: "Ausflug im Freien" },
+            { src: 'image6.avif', fr: "Pause conviviale", en: "Friendly Break", de: "Gemütliche Pause" },
+            { src: 'image7.avif', fr: "Souvenir d'excursion", en: "Excursion Memory", de: "Ausflugserinnerung" },
+            { src: 'image8.avif', fr: "Circuit à Sousse", en: "Sousse Tour", de: "Tour in Sousse" },
+            { src: 'image9.avif', fr: "Tradition tunisienne", en: "Tunisian Tradition", de: "Tunesische Tradition" },
+            { src: 'image10.avif', fr: "Panoramas du Sahel", en: "Sahel Panoramas", de: "Sahel-Panoramen" },
+            { src: 'el-jem.jpg', fr: "Amphithéâtre d'El Jem", en: "El Jem Amphitheatre", de: "Amphitheater von El Jem" },
+            { src: 'carthage-sidi-bou-said.jpg', fr: "Sidi Bou Saïd & Carthage", en: "Sidi Bou Saïd & Carthage", de: "Sidi Bou Saïd & Karthago" }
+        ];
+
+        // Galerie photo interactive (13 clichés locaux)
+        const galleryItems = [
+            { src: 'images/quad-vue-mer.avif', fr: "Quad avec vue sur la mer", en: "Quad with sea view", de: "Quad mit Meerblick" },
+            { src: 'images/quad-oliveraie.avif', fr: "Pistes d'oliveraies à Sousse", en: "Olive grove tracks in Sousse", de: "Olivenhain-Pisten in Sousse" },
+            { src: 'images/quad-foret.avif', fr: "Balade en quad en forêt", en: "Forest quad ride", de: "Quad-Tour im Wald" },
+            { src: 'images/quad-foret-dos.avif', fr: "Convoi en forêt de Kalaa Kebira", en: "Kalaa Kebira forest trail", de: "Waldweg in Kalaa Kebira" },
+            { src: 'images/quad-action-lagune.avif', fr: "Quad au bord de la lagune", en: "Quad riding by the lagoon", de: "Quad fahren an der Lagune" },
+            { src: 'images/quad-pause-flamants.avif', fr: "Pause photo face aux flamants roses", en: "Photo stop facing pink flamingos", de: "Fotostopp vor den Flamingos" },
+            { src: 'images/caleche-chameau-the.avif', fr: "Dromadaire, calèche & pause thé", en: "Camel, carriage & tea break", de: "Kamel, Kutsche & Teepause" },
+            { src: 'images/caleche-chameaux-lagune.avif', fr: "Calèche & chameaux à la lagune", en: "Carriage & camels at the lagoon", de: "Kutsche & Kamele an der Lagune" },
+            { src: 'images/chameaux-lagune.avif', fr: "Caravane au bord de l'eau", en: "Camel caravan by the water", de: "Kamelkarawane am Wasser" },
+            { src: 'images/dromadaire-foret.avif', fr: "Dromadaire sous les pins", en: "Camel ride under pine trees", de: "Kamelritt unter Pinien" },
+            { src: 'images/ferme-autruches.avif', fr: "Ferme locale & autruches", en: "Local farm & ostriches", de: "Bauernhof & Strauße" },
+            { src: 'images/pause-the-quad.avif', fr: "Pause thé conviviale avec le guide", en: "Friendly tea break with the guide", de: "Gemütliche Teepause mit Guide" },
+            { src: 'images/flamants-quad-chameaux.avif', fr: "Flamants roses, quad & chameaux", en: "Flamingos, quad & camels", de: "Flamingos, Quad & Kamele" }
         ];
 
         const reviewsData = {
@@ -941,6 +1130,7 @@
 
             // Ré-afficher les sections dynamiques
             renderExcursions();
+            renderGallery();
             renderReviews();
             renderFaq();
             populateActivitySelect();
@@ -949,55 +1139,111 @@
 
         function renderExcursions() {
             const grid = document.getElementById('excursions-grid');
+            if (!grid) return;
             const dict = i18n[currentLang];
-            const filtered = excursions.filter(item => selectedCategory === 'all' || item.category === selectedCategory);
+            const filtered = selectedCategory === 'all'
+                ? excursions
+                : excursions.filter(exc => exc.category === selectedCategory);
 
             grid.innerHTML = filtered.map(exc => {
                 const data = exc[currentLang];
-                const priceTnd = Math.round(exc.priceEur * EUR_TO_TND);
                 return `
-                <article class="bg-white rounded-3xl overflow-hidden shadow-sm border border-sand-dark/40 card-hover flex flex-col justify-between">
-                    <div>
-                        <div class="relative h-56 overflow-hidden">
-                            <img src="${exc.image}" onerror="this.src='${exc.fallback}'" alt="${data.title}" class="w-full h-full object-cover">
-                            <span class="absolute top-4 left-4 bg-white/95 text-turquoise-dark text-xs font-bold px-3 py-1 rounded-full shadow-sm">
-                                ${data.badge}
-                            </span>
-                            <span class="absolute bottom-3 right-3 bg-turquoise-dark/90 text-white text-xs font-bold px-3 py-1.5 rounded-full">
-                                <i class="fa-regular fa-clock mr-1 text-sand"></i> ${data.duration}
-                            </span>
-                        </div>
-
-                        <div class="p-6">
-                            <div class="text-xs font-semibold text-terracotta mb-2">
-                                <i class="fa-solid fa-location-dot mr-1"></i> ${data.location}
-                            </div>
-                            <h3 class="font-serif text-xl font-bold text-turquoise-dark mb-2.5">${data.title}</h3>
-                            <p class="text-slate-600 text-sm leading-relaxed mb-4">${data.desc}</p>
-                            <div class="flex flex-wrap gap-1.5">
-                                ${data.included.map(inc => `
-                                    <span class="text-[11px] font-medium bg-sand-light text-slate-700 px-2.5 py-1 rounded-lg border border-sand-dark/30">
-                                        <i class="fa-solid fa-check text-green-600 mr-1"></i>${inc}
-                                    </span>
-                                `).join('')}
-                            </div>
-                        </div>
+                <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-sand-dark/40 flex flex-col card-hover">
+                    <div class="relative h-56 overflow-hidden bg-sand">
+                        <img src="${exc.image}" onerror="this.src='${exc.fallback}'" alt="${data.title}" loading="lazy" class="w-full h-full object-cover">
+                        <span class="absolute top-4 left-4 bg-terracotta text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">${data.badge}</span>
+                        <span class="absolute bottom-3 right-3 bg-turquoise-dark/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full flex items-center gap-1.5">
+                            <i class="fa-regular fa-clock"></i> ${data.duration}
+                        </span>
                     </div>
-
-                    <div class="px-6 pb-6 pt-3 border-t border-sand-dark/30 flex items-center justify-between gap-4">
-                        <div>
-                            <span class="text-[11px] text-slate-400 uppercase font-semibold block">${dict.card_from}</span>
-                            <span class="text-2xl font-bold text-turquoise-dark">${exc.priceEur} €</span>
-                            <span class="text-xs text-slate-500 block">≈ ${priceTnd} TND ${dict.card_per_person}</span>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <p class="text-xs font-semibold text-turquoise uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
+                            <i class="fa-solid fa-location-dot text-terracotta"></i> ${data.location}
+                        </p>
+                        <h3 class="font-serif text-xl font-bold text-slate-800 mb-2 leading-snug">${data.title}</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">${data.desc}</p>
+                        <div class="flex flex-wrap gap-2 mb-5">
+                            ${data.included.map(item => `<span class="text-xs bg-sand-light text-slate-700 border border-sand-dark/40 px-2.5 py-1 rounded-full"><i class="fa-solid fa-check text-green-600 mr-1"></i>${item}</span>`).join('')}
                         </div>
-                        <button onclick="openReservationModal('${exc.id}')" class="bg-terracotta hover:bg-terracotta-hover text-white font-semibold text-sm px-5 py-3 rounded-xl shadow-sm transition-all">
-                            ${dict.btn_book}
-                        </button>
+                        <div class="pt-4 border-t border-sand-dark/30 flex items-center justify-between">
+                            <div>
+                                <span class="text-[11px] text-slate-500 block uppercase tracking-wider">${dict.card_from}</span>
+                                <span class="text-2xl font-bold text-terracotta">${exc.priceEur} €</span>
+                                <span class="text-xs text-slate-500">${dict.card_per_person}</span>
+                            </div>
+                            <button type="button" onclick="openReservationModal('${exc.id}')" class="bg-turquoise hover:bg-turquoise-dark text-white font-semibold px-5 py-2.5 rounded-full text-sm shadow-sm transition-all flex items-center gap-2">
+                                <i class="fa-regular fa-calendar-check"></i> ${dict.btn_book}
+                            </button>
+                        </div>
                     </div>
                 </article>
                 `;
             }).join('');
         }
+
+        function renderGallery() {
+            const grid = document.getElementById('gallery-grid');
+            if (!grid) return;
+            grid.innerHTML = galleryItems.map((item, index) => {
+                const caption = item[currentLang];
+                const safeText = encodeURIComponent(caption).replace(/'/g, '%27');
+                const fallback = `https://placehold.co/600x450/0E6BA8/FFFFFF?text=${safeText}`;
+                return `
+                <button type="button" onclick="openLightbox(${index})" class="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-sand border border-sand-dark/40 shadow-sm focus:outline-none focus:ring-2 focus:ring-terracotta">
+                    <img src="${item.src}" onerror="this.onerror=null;this.src='${fallback}'" alt="${caption}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3">
+                        <span class="text-white text-xs sm:text-sm font-medium text-left line-clamp-1">${caption}</span>
+                    </div>
+                    <span class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/85 text-turquoise-dark flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-sm">
+                        <i class="fa-solid fa-magnifying-glass-plus text-xs"></i>
+                    </span>
+                </button>
+                `;
+            }).join('');
+        }
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            updateLightboxContent();
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        function changeLightbox(step) {
+            currentLightboxIndex = (currentLightboxIndex + step + galleryItems.length) % galleryItems.length;
+            updateLightboxContent();
+        }
+
+        function updateLightboxContent() {
+            const item = galleryItems[currentLightboxIndex];
+            const caption = item[currentLang];
+            const imgEl = document.getElementById('lightbox-img');
+            imgEl.onerror = () => {
+                imgEl.src = `https://placehold.co/1000x700/094A75/FFFFFF?text=${encodeURIComponent(caption)}`;
+            };
+            imgEl.src = item.src;
+            imgEl.alt = caption;
+            document.getElementById('lightbox-caption').textContent = caption;
+            document.getElementById('lightbox-counter').textContent = `${currentLightboxIndex + 1} / ${galleryItems.length}`;
+        }
+
+        // Fermeture et navigation clavier pour la Lightbox
+        document.addEventListener('keydown', (e) => {
+            const modal = document.getElementById('lightbox-modal');
+            if (!modal || modal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') changeLightbox(1);
+            if (e.key === 'ArrowLeft') changeLightbox(-1);
+        });
 
         function renderReviews() {
             const grid = document.getElementById('reviews-grid');
@@ -1140,3 +1386,4 @@
     </script>
 </body>
 </html>
+```
