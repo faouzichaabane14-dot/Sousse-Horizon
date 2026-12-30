@@ -802,7 +802,7 @@
                 id: 'quad-coast',
                 category: 'quad',
                 priceEur: 45,
-                image: 'image 19.avif',
+                image: 'image19.avif',
                 fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+Oliveraies+Sousse',
                 fr: {
                     title: "Excursion en Quad (Oliveraies & Vue Mer)",
@@ -926,7 +926,7 @@
                 id: 'quad-flamingos',
                 category: 'quad',
                 priceEur: 55,
-                image: 'image23.avif',
+                image: 'image9.avif',
                 fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+%26+Flamants+Roses',
                 fr: {
                     title: "Combo Quad, Flamants Roses & Lagune",
@@ -957,7 +957,7 @@
                 id: 'camel-forest-tea',
                 category: 'nature',
                 priceEur: 38,
-                image: 'image6.avif',
+                image: 'image4.avif',
                 fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Dromadaire+%26+The',
                 fr: {
                     title: "Dromadaire en Forêt & Pause Thé",
@@ -1050,11 +1050,12 @@
 
         // Galerie photo interactive (images uploadées à la racine de GitHub)
         const galleryItems = [
-            { src: 'image 19.avif', fr: "Quad : Oliveraies & Vue Mer", en: "Quad: Olive Groves & Sea View", de: "Quad: Olivenhaine & Meerblick" },
+            { src: 'image19.avif', fr: "Quad : Oliveraies & Vue Mer", en: "Quad: Olive Groves & Sea View", de: "Quad: Olivenhaine & Meerblick" },
             { src: 'image12.avif', fr: "Balade en Quad en Forêt", en: "Forest Quad Adventure", de: "Quad-Tour durch den Wald" },
             { src: 'image14.avif', fr: "Chameau & Calèche à la Lagune", en: "Camel & Carriage by the Lagoon", de: "Kamelritt & Kutschfahrt" },
             { src: 'image2.avif', fr: "Ferme Locale & Autruches", en: "Local Farm & Ostriches", de: "Bauernhof & Strauße" },
-            { src: 'image23.avif', fr: "Quad, Flamants Roses & Lagune", en: "Quad, Flamingos & Lagoon", de: "Quad, Flamingos & Lagune" },
+            { src: 'image9.avif', fr: "Quad, Flamants Roses & Lagune", en: "Quad, Flamingos & Lagoon", de: "Quad, Flamingos & Lagune" },
+            { src: 'image4.avif', fr: "Dromadaire en Forêt & Pause Thé", en: "Forest Camel Ride & Tea Break", de: "Kamelritt im Wald & Teepause" },
             { src: 'image27.avif', fr: "Amphithéâtre d'El Jem (1)", en: "El Jem Amphitheatre (1)", de: "Amphitheater von El Jem (1)" },
             { src: 'image28.avif', fr: "Amphithéâtre d'El Jem (2)", en: "El Jem Amphitheatre (2)", de: "Amphitheater von El Jem (2)" },
             { src: 'image29.avif', fr: "Amphithéâtre d'El Jem (3)", en: "El Jem Amphitheatre (3)", de: "Amphitheater von El Jem (3)" },
@@ -1132,15 +1133,15 @@
                 if (i18n[lang][key]) {
                     el.innerHTML = i18n[lang][key];
                 }
-            });
-
-            // Ré-afficher les sections dynamiques
-            renderExcursions();
-            renderGallery();
-            renderReviews();
-            renderFaq();
-            populateActivitySelect();
-            calculateTotal();
+        function handleImageFallback(img, src, fallback) {
+            const triedJpg = img.dataset.triedJpg === '1';
+            if (!triedJpg && src.toLowerCase().endsWith('.avif')) {
+                img.dataset.triedJpg = '1';
+                img.src = src.replace(/\.avif$/i, '.jpg');
+                return;
+            }
+            img.onerror = null;
+            img.src = fallback;
         }
 
         function renderExcursions() {
@@ -1156,7 +1157,7 @@
                 return `
                 <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-sand-dark/40 flex flex-col card-hover">
                     <div class="relative h-56 overflow-hidden bg-sand">
-                        <img src="${exc.image}" onerror="this.src='${exc.fallback}'" alt="${data.title}" loading="lazy" class="w-full h-full object-cover">
+                        <img src="${exc.image}" onerror="handleImageFallback(this, '${exc.image}', '${exc.fallback}')" alt="${data.title}" loading="lazy" class="w-full h-full object-cover">
                         <span class="absolute top-4 left-4 bg-terracotta text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">${data.badge}</span>
                         <span class="absolute bottom-3 right-3 bg-turquoise-dark/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full flex items-center gap-1.5">
                             <i class="fa-regular fa-clock"></i> ${data.duration}
@@ -1196,7 +1197,7 @@
                 const fallback = `https://placehold.co/600x450/0E6BA8/FFFFFF?text=${safeText}`;
                 return `
                 <button type="button" onclick="openLightbox(${index})" class="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-sand border border-sand-dark/40 shadow-sm focus:outline-none focus:ring-2 focus:ring-terracotta">
-                    <img src="${item.src}" onerror="this.onerror=null;this.src='${fallback}'" alt="${caption}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <img src="${item.src}" onerror="handleImageFallback(this, '${item.src}', '${fallback}')" alt="${caption}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3">
                         <span class="text-white text-xs sm:text-sm font-medium text-left line-clamp-1">${caption}</span>
                     </div>
@@ -1233,9 +1234,9 @@
             const item = galleryItems[currentLightboxIndex];
             const caption = item[currentLang];
             const imgEl = document.getElementById('lightbox-img');
-            imgEl.onerror = () => {
-                imgEl.src = `https://placehold.co/1000x700/094A75/FFFFFF?text=${encodeURIComponent(caption)}`;
-            };
+            const fallback = `https://placehold.co/1000x700/094A75/FFFFFF?text=${encodeURIComponent(caption)}`;
+            imgEl.dataset.triedJpg = '0';
+            imgEl.onerror = () => handleImageFallback(imgEl, item.src, fallback);
             imgEl.src = item.src;
             imgEl.alt = caption;
             document.getElementById('lightbox-caption').textContent = caption;
