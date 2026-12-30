@@ -1133,6 +1133,17 @@
                 if (i18n[lang][key]) {
                     el.innerHTML = i18n[lang][key];
                 }
+            });
+
+            // Re-rendre les sections dynamiques dans la langue choisie
+            renderExcursions();
+            renderGallery();
+            renderReviews();
+            renderFaq();
+            populateActivitySelect();
+            calculateTotal();
+        }
+
         function handleImageFallback(img, src, fallback) {
             const triedJpg = img.dataset.triedJpg === '1';
             if (!triedJpg && src.toLowerCase().endsWith('.avif')) {
