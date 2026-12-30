@@ -1145,10 +1145,12 @@
         }
 
         function handleImageFallback(img, src, fallback) {
-            const triedJpg = img.dataset.triedJpg === '1';
-            if (!triedJpg && src.toLowerCase().endsWith('.avif')) {
-                img.dataset.triedJpg = '1';
-                img.src = src.replace(/\.avif$/i, '.jpg');
+            const base = src.replace(/\.[^/.]+$/, '');
+            const exts = ['.avif', '.jpg', '.jpeg', '.png', '.JPG', '.JPEG', '.PNG'];
+            const currentStep = parseInt(img.dataset.extStep || '0', 10);
+            if (currentStep < exts.length) {
+                img.dataset.extStep = String(currentStep + 1);
+                img.src = base + exts[currentStep];
                 return;
             }
             img.onerror = null;
