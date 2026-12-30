@@ -120,9 +120,10 @@
                 <!-- Actions Desktop (Langues + Bouton Réserver) -->
                 <div class="hidden md:flex items-center space-x-4">
                     <div class="flex items-center bg-sand rounded-full p-1 text-xs font-bold text-slate-700 border border-sand-dark/40" role="group" aria-label="Language switcher">
-                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn active px-3 py-1 rounded-full transition-all">🇫🇷 FR</button>
-                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-3 py-1 rounded-full transition-all hover:text-terracotta">🇬🇧 EN</button>
-                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-3 py-1 rounded-full transition-all hover:text-terracotta">🇩🇪 DE</button>
+                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn active px-2.5 py-1 rounded-full transition-all">🇫🇷 FR</button>
+                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full transition-all hover:text-terracotta">🇬🇧 EN</button>
+                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-2.5 py-1 rounded-full transition-all hover:text-terracotta">🇩🇪 DE</button>
+                        <button type="button" onclick="setLanguage('pl')" data-lang="pl" class="lang-btn px-2.5 py-1 rounded-full transition-all hover:text-terracotta">🇵🇱 PL</button>
                     </div>
                     <button onclick="openReservationModal()" class="bg-terracotta hover:bg-terracotta-hover text-white font-semibold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all flex items-center gap-2 text-sm">
                         <i class="fa-regular fa-calendar-check"></i>
@@ -132,10 +133,11 @@
 
                 <!-- Actions Mobile -->
                 <div class="md:hidden flex items-center space-x-2">
-                    <div class="flex items-center bg-sand rounded-full p-0.5 text-[11px] font-bold border border-sand-dark/40">
-                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn active px-2 py-1 rounded-full">FR</button>
-                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2 py-1 rounded-full">EN</button>
-                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-2 py-1 rounded-full">DE</button>
+                    <div class="flex items-center bg-sand rounded-full p-0.5 text-[10px] font-bold border border-sand-dark/40">
+                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn active px-1.5 py-1 rounded-full">FR</button>
+                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-1.5 py-1 rounded-full">EN</button>
+                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-1.5 py-1 rounded-full">DE</button>
+                        <button type="button" onclick="setLanguage('pl')" data-lang="pl" class="lang-btn px-1.5 py-1 rounded-full">PL</button>
                     </div>
                     <button id="mobile-menu-btn" aria-label="Menu" class="p-2 rounded-xl text-turquoise-dark hover:bg-sand transition-colors">
                         <i class="fa-solid fa-bars text-xl"></i>
@@ -793,6 +795,88 @@
                 wa_total: "Geschätzter Preis",
                 wa_name: "Name",
                 wa_hotel: "Hotel (Abholung)"
+            },
+            pl: {
+                nav_home: "Strona główna",
+                nav_excursions: "Wycieczki",
+                nav_guide: "Twój przewodnik",
+                nav_gallery: "Galeria",
+                nav_reviews: "Opinie",
+                nav_faq: "Info & FAQ",
+                btn_book: "Rezerwuj",
+                btn_book_now: "Zarezerwuj wycieczkę",
+                hero_badge: "Certyfikowany lokalny przewodnik • Sousse & Port El Kantaoui",
+                hero_title: 'Odkryj Sousse <span class="text-sand italic">inaczej</span>: morze, lasy i tradycja.',
+                hero_subtitle: "Wyprawy quadami przez gaje oliwne i las Kalaa Kebira, przejażdżki na wielbłądach z wizytą w lokalnej farmie, jazda konna o zachodzie słońca i prywatne zwiedzanie Medyny.",
+                hero_cta_explore: "Zobacz wycieczki",
+                hero_cta_whatsapp: "Rezerwacja WhatsApp",
+                stat_exp: "Lat doświadczenia",
+                stat_rating: "Ocena podróżnych",
+                stat_pickup: "Transfer z hotelu w cenie",
+                cat_eyebrow: "Katalog aktywności",
+                cat_title: "Nasze wycieczki w Sousse",
+                cat_subtitle: "Wszystkie wycieczki obejmują odbiór i powrót do Twojego hotelu w Sousse, Port El Kantaoui lub Hammam Sousse.",
+                filter_all: "Wszystkie",
+                filter_quad: "Quady & Przygoda",
+                filter_nature: "Natura & Zwierzęta",
+                filter_tradition: "Tradycja",
+                filter_culture: "Kultura & Wycieczki",
+                card_from: "Od",
+                card_per_person: "/ os.",
+                guide_badge: "Lokalny & Certyfikowany",
+                guide_eyebrow: "Twój lokalny przewodnik",
+                guide_title: "Prawdziwa tunezyjska gościnność",
+                guide_text: "Urodziłem się i wychowałem w Sousse, a od ponad 8 lat dzielę się pasją do mojego regionu. Z dala od zatłoczonych autobusów zabieram Cię do rodzinnych gajów oliwnych w Kalaa Kebira, leśnych ścieżek, na wybrzeże Hergla oraz do ukrytych zakątków Medyny w Sousse.",
+                feat1_title: "Odbiór w cenie",
+                feat1_desc: "Sousse, Port El Kantaoui & Hammam Sousse.",
+                feat2_title: "Wielojęzyczny przewodnik",
+                feat2_desc: "Płynny francuski, angielski i niemiecki.",
+                feat3_title: "Małe grupy",
+                feat3_desc: "Wycieczki prywatne lub w kameralnym gronie.",
+                feat4_title: "Płatność na miejscu",
+                feat4_desc: "Bezpłatne anulowanie do 24h przed.",
+                gal_eyebrow: "Wspomnienia z Sousse",
+                gal_title: "Galeria zdjęć",
+                gal_subtitle: "Zobacz nasze najpiękniejsze chwile wśród gajów oliwnych, lasów Kalaa Kebira, lokalnej farmy i laguny z flamingami. Kliknij zdjęcie, aby je powiększyć.",
+                rev_eyebrow: "Opinie",
+                rev_title: "Odkryli Sousse razem z nami",
+                faq_eyebrow: "Częste pytania",
+                faq_title: "Warto wiedzieć przed wyjazdem",
+                cta_title: "Gotowy na przygodę w Sousse?",
+                cta_subtitle: "Zarezerwuj termin w 30 sekund i otrzymaj bezpośrednie potwierdzenie na WhatsApp.",
+                cta_btn: "Zarezerwuj teraz",
+                footer_desc: "Twój zaufany lokalny przewodnik w Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira i Hergla.",
+                footer_links: "Nawigacja",
+                footer_contact: "Kontakt",
+                footer_rights: "Wszelkie prawa zastrzeżone.",
+                modal_title: "Zarezerwuj wycieczkę",
+                modal_subtitle: "Płatność na miejscu • Bezpłatne anulowanie 24h przed",
+                label_activity: "Wycieczka *",
+                label_date: "Preferowana data *",
+                label_slot: "Pora dnia *",
+                slot_morning: "Rano (09:00)",
+                slot_afternoon: "Popołudnie (14:00)",
+                slot_sunset: "Zachód słońca (17:00)",
+                label_adults: "Dorośli (12+ lat)",
+                label_children: "Dzieci (-50%)",
+                label_total: "Szacowany koszt:",
+                label_name: "Imię i nazwisko *",
+                label_hotel: "Hotel w Sousse / Port El Kantaoui *",
+                btn_generate_wa: "Utwórz wiadomość WhatsApp",
+                confirm_title: "Wiadomość gotowa!",
+                confirm_desc: "Sprawdź podsumowanie poniżej i kliknij przycisk, aby wysłać je do przewodnika na WhatsApp.",
+                btn_send_wa: "Wyślij na WhatsApp",
+                btn_edit: "Edytuj",
+                wa_greeting: "Dzień dobry Sousse Horizon Excursions! 👋\nChciałbym zarezerwować wycieczkę:",
+                wa_excursion: "Wycieczka",
+                wa_date: "Data",
+                wa_slot: "Godzina",
+                wa_guests: "Uczestnicy",
+                wa_adults: "dorosłych",
+                wa_children: "dzieci",
+                wa_total: "Szacowany koszt",
+                wa_name: "Imię i nazwisko",
+                wa_hotel: "Hotel (odbiór)"
             }
         };
 
@@ -827,6 +911,14 @@
                     badge: "Beliebt",
                     desc: "Fahren Sie durch Olivenhaine rund um Port El Kantaoui und Sousse mit traumhaftem Panoramablick auf das Mittelmeer.",
                     included: ["300ccm Quad", "Helm & Brille", "Hoteltransfer"]
+                },
+                pl: {
+                    title: "Wyprawa quadem (Gaje oliwne i widok na morze)",
+                    location: "Sousse & Port El Kantaoui",
+                    duration: "2–3 godz.",
+                    badge: "Popularne",
+                    desc: "Przejedź trasami wśród gajów oliwnych wokół Port El Kantaoui i Sousse z panoramicznym widokiem na Morze Śródziemne.",
+                    included: ["Quad 300cc", "Kask i gogle", "Transfer z hotelu"]
                 }
             },
             {
@@ -858,6 +950,14 @@
                     badge: "Abenteuer",
                     desc: "Entdecken Sie wilde Waldwege in Kalaa Kebira, nur 15 Min. von Sousse entfernt. Natur pur, Schotterpisten und eine Minztee-Pause.",
                     included: ["Automatik-Quad", "Lokaler Guide", "Minztee-Pause"]
+                },
+                pl: {
+                    title: "Jazda quadem po lesie",
+                    location: "Las Kalaa Kebira (Sousse)",
+                    duration: "2,5 godz.",
+                    badge: "Przygoda",
+                    desc: "Odkryj dzikie leśne ścieżki Kalaa Kebira, zaledwie 15 min od Sousse. Świeże powietrze, szutrowe trasy i przerwa na herbatę miętową.",
+                    included: ["Automatyczny quad", "Lokalny przewodnik", "Herbata miętowa"]
                 }
             },
             {
@@ -889,6 +989,14 @@
                     badge: "Familie",
                     desc: "Ein entspannter Ausflug mit Kamelritt und traditioneller Pferdekutschfahrt entlang der ruhigen Lagune.",
                     included: ["Kamel & Kutsche", "Fotostopps", "Hoteltransfer"]
+                },
+                pl: {
+                    title: "Wielbłąd i bryczka nad laguną",
+                    location: "Laguna w Sousse / Hergla",
+                    duration: "2,5–3 godz.",
+                    badge: "Dla rodzin",
+                    desc: "Spokojna wycieczka łącząca przejażdżkę na wielbłądzie z tradycyjną przejażdżką bryczką wzdłuż malowniczej laguny.",
+                    included: ["Wielbłąd i bryczka", "Przerwa na zdjęcia", "Transfer z hotelu"]
                 }
             },
             {
@@ -920,6 +1028,14 @@
                     badge: "Authentisch",
                     desc: "Besuchen Sie einen traditionellen Bauernhof: Strauße aus nächster Nähe, Olivenölverkostung, warmes Tabouna-Brot und Minztee.",
                     included: ["Führung", "Verkostung", "Hoteltransfer"]
+                },
+                pl: {
+                    title: "Wizyta na lokalnej farmie i strusie",
+                    location: "Okolice Sousse",
+                    duration: "2,5 godz.",
+                    badge: "Autentyczne",
+                    desc: "Odwiedź tradycyjną farmę: spotkanie ze strusiami, degustacja świeżej oliwy z oliwek, ciepłego chleba tabouna i herbaty miętowej.",
+                    included: ["Zwiedzanie z przewodnikiem", "Degustacja", "Transfer z hotelu"]
                 }
             },
             {
@@ -951,6 +1067,14 @@
                     badge: "Bestseller",
                     desc: "Fahren Sie mit dem Quad zur wilden Lagune und genießen Sie einen unvergesslichen Fotostopp mit Blick auf die rosa Flamingos.",
                     included: ["300ccm Quad", "Flamingo-Stopp", "Hoteltransfer"]
+                },
+                pl: {
+                    title: "Kombo: Quad, flamingi i laguna",
+                    location: "Laguna w Sousse / Hergla",
+                    duration: "3 godz.",
+                    badge: "Bestseller",
+                    desc: "Dojedź quadem nad dziką lagunę i zatrzymaj się na niezapomnianą sesję zdjęciową z różowymi flamingami w tle.",
+                    included: ["Quad 300cc", "Przerwa na flamingi", "Transfer z hotelu"]
                 }
             },
             {
@@ -982,6 +1106,14 @@
                     badge: "Entspannung",
                     desc: "Genießen Sie einen ruhigen Kamelritt im Schatten der Pinien, gefolgt von traditionellem Minztee und tunesischem Gebäck.",
                     included: ["Kamelritt", "Tee & Gebäck", "Hoteltransfer"]
+                },
+                pl: {
+                    title: "Wielbłąd w lesie i przerwa na herbatę",
+                    location: "Las Kalaa Kebira (Sousse)",
+                    duration: "2,5 godz.",
+                    badge: "Relaks",
+                    desc: "Przejażdżka na wielbłądzie w cieniu sosen, a następnie tradycyjna herbata miętowa i lokalne wypieki w przyjaznej atmosferze.",
+                    included: ["Przejażdżka na wielbłądzie", "Herbata i ciastka", "Transfer z hotelu"]
                 }
             },
             {
@@ -1013,6 +1145,14 @@
                     badge: "Highlight",
                     desc: "Entdecken Sie eines der größten römischen Amphitheater der Welt (UNESCO-Weltkulturerbe), inklusive der unterirdischen Galerien und des Museums.",
                     included: ["Klimatisierter Transfer", "Lokaler Guide", "Hotelabholung"]
+                },
+                pl: {
+                    title: "Wycieczka do amfiteatru w El Jem",
+                    location: "Wyjazd z Sousse • El Jem",
+                    duration: "Pół dnia (4,5 godz.)",
+                    badge: "Obowiązkowe",
+                    desc: "Odkryj jeden z największych rzymskich amfiteatrów na świecie, wpisany na listę UNESCO. Zwiedzanie areny, podziemnych galerii i muzeum.",
+                    included: ["Klimatyzowany transport", "Lokalny przewodnik", "Transfer z hotelu"]
                 }
             },
             {
@@ -1044,25 +1184,33 @@
                     badge: "Bestseller",
                     desc: "Eine Reise durch 2.000 Jahre Geschichte: die antiken Ruinen von Karthago und die berühmten blau-weißen Gassen von Sidi Bou Saïd mit Meerblick.",
                     included: ["Privater Transfer", "Freizeit in Sidi Bou Saïd", "Hotelabholung"]
+                },
+                pl: {
+                    title: "Wycieczka Kartagina i Sidi Bou Saïd",
+                    location: "Wyjazd z Sousse • Tunis",
+                    duration: "Cały dzień",
+                    badge: "Bestseller",
+                    desc: "Dzień pełen historii: starożytne ruiny Kartaginy oraz malownicze niebiesko-białe uliczki Sidi Bou Saïd z widokiem na morze.",
+                    included: ["Prywatny transport", "Czas wolny w Sidi Bou Saïd", "Transfer z hotelu"]
                 }
             }
         ];
 
         // Galerie photo interactive (images uploadées à la racine de GitHub)
         const galleryItems = [
-            { src: 'image19.avif', fr: "Quad : Oliveraies & Vue Mer", en: "Quad: Olive Groves & Sea View", de: "Quad: Olivenhaine & Meerblick" },
-            { src: 'image12.avif', fr: "Balade en Quad en Forêt", en: "Forest Quad Adventure", de: "Quad-Tour durch den Wald" },
-            { src: 'image14.avif', fr: "Chameau & Calèche à la Lagune", en: "Camel & Carriage by the Lagoon", de: "Kamelritt & Kutschfahrt" },
-            { src: 'image2.avif', fr: "Ferme Locale & Autruches", en: "Local Farm & Ostriches", de: "Bauernhof & Strauße" },
-            { src: 'image9.avif', fr: "Quad, Flamants Roses & Lagune", en: "Quad, Flamingos & Lagoon", de: "Quad, Flamingos & Lagune" },
-            { src: 'image4.avif', fr: "Dromadaire en Forêt & Pause Thé", en: "Forest Camel Ride & Tea Break", de: "Kamelritt im Wald & Teepause" },
-            { src: 'image27.avif', fr: "Amphithéâtre d'El Jem (1)", en: "El Jem Amphitheatre (1)", de: "Amphitheater von El Jem (1)" },
-            { src: 'image28.avif', fr: "Amphithéâtre d'El Jem (2)", en: "El Jem Amphitheatre (2)", de: "Amphitheater von El Jem (2)" },
-            { src: 'image29.avif', fr: "Amphithéâtre d'El Jem (3)", en: "El Jem Amphitheatre (3)", de: "Amphitheater von El Jem (3)" },
-            { src: 'image26.avif', fr: "Carthage & Sidi Bou Saïd (1)", en: "Carthage & Sidi Bou Saïd (1)", de: "Karthago & Sidi Bou Saïd (1)" },
-            { src: 'image30.avif', fr: "Carthage & Sidi Bou Saïd (2)", en: "Carthage & Sidi Bou Saïd (2)", de: "Karthago & Sidi Bou Saïd (2)" },
-            { src: 'image31.avif', fr: "Carthage & Sidi Bou Saïd (3)", en: "Carthage & Sidi Bou Saïd (3)", de: "Karthago & Sidi Bou Saïd (3)" },
-            { src: 'image32.avif', fr: "Carthage & Sidi Bou Saïd (4)", en: "Carthage & Sidi Bou Saïd (4)", de: "Karthago & Sidi Bou Saïd (4)" }
+            { src: 'image19.avif', fr: "Quad : Oliveraies & Vue Mer", en: "Quad: Olive Groves & Sea View", de: "Quad: Olivenhaine & Meerblick", pl: "Quad: Gaje oliwne i widok na morze" },
+            { src: 'image12.avif', fr: "Balade en Quad en Forêt", en: "Forest Quad Adventure", de: "Quad-Tour durch den Wald", pl: "Jazda quadem po lesie" },
+            { src: 'image14.avif', fr: "Chameau & Calèche à la Lagune", en: "Camel & Carriage by the Lagoon", de: "Kamelritt & Kutschfahrt", pl: "Wielbłąd i bryczka nad laguną" },
+            { src: 'image2.avif', fr: "Ferme Locale & Autruches", en: "Local Farm & Ostriches", de: "Bauernhof & Strauße", pl: "Lokalna farma i strusie" },
+            { src: 'image9.avif', fr: "Quad, Flamants Roses & Lagune", en: "Quad, Flamingos & Lagoon", de: "Quad, Flamingos & Lagune", pl: "Quad, flamingi i laguna" },
+            { src: 'image4.avif', fr: "Dromadaire en Forêt & Pause Thé", en: "Forest Camel Ride & Tea Break", de: "Kamelritt im Wald & Teepause", pl: "Wielbłąd w lesie i herbata" },
+            { src: 'image27.avif', fr: "Amphithéâtre d'El Jem (1)", en: "El Jem Amphitheatre (1)", de: "Amphitheater von El Jem (1)", pl: "Amfiteatr w El Jem (1)" },
+            { src: 'image28.avif', fr: "Amphithéâtre d'El Jem (2)", en: "El Jem Amphitheatre (2)", de: "Amphitheater von El Jem (2)", pl: "Amfiteatr w El Jem (2)" },
+            { src: 'image29.avif', fr: "Amphithéâtre d'El Jem (3)", en: "El Jem Amphitheatre (3)", de: "Amphitheater von El Jem (3)", pl: "Amfiteatr w El Jem (3)" },
+            { src: 'image26.avif', fr: "Carthage & Sidi Bou Saïd (1)", en: "Carthage & Sidi Bou Saïd (1)", de: "Karthago & Sidi Bou Saïd (1)", pl: "Kartagina i Sidi Bou Saïd (1)" },
+            { src: 'image30.avif', fr: "Carthage & Sidi Bou Saïd (2)", en: "Carthage & Sidi Bou Saïd (2)", de: "Karthago & Sidi Bou Saïd (2)", pl: "Kartagina i Sidi Bou Saïd (2)" },
+            { src: 'image31.avif', fr: "Carthage & Sidi Bou Saïd (3)", en: "Carthage & Sidi Bou Saïd (3)", de: "Karthago & Sidi Bou Saïd (3)", pl: "Kartagina i Sidi Bou Saïd (3)" },
+            { src: 'image32.avif', fr: "Carthage & Sidi Bou Saïd (4)", en: "Carthage & Sidi Bou Saïd (4)", de: "Karthago & Sidi Bou Saïd (4)", pl: "Kartagina i Sidi Bou Saïd (4)" }
         ];
 
         const reviewsData = {
@@ -1080,6 +1228,11 @@
                 { text: "Toller Quad-Ausflug durch den Wald von Kalaa Kebira bei Sousse! Sehr professioneller Guide und herzlicher Empfang.", author: "Thomas & Julia", origin: "München, Deutschland" },
                 { text: "Der Kamelritt und die Verkostung von warmem Tabouna-Brot auf dem Bauernhof waren unser schönstes Urlaubserlebnis in Sousse.", author: "Katrin S.", origin: "Berlin, Deutschland" },
                 { text: "Traumhafter Ausritt bei Sonnenuntergang am Strand von Sousse. Pünktliche Abholung in Port El Kantaoui.", author: "Stefan W.", origin: "Wien, Österreich" }
+            ],
+            pl: [
+                { text: "Świetna wycieczka quadami po lesie Kalaa Kebira koło Sousse! Bardzo profesjonalny przewodnik i ciepłe przyjęcie.", author: "Anna & Piotr", origin: "Warszawa, Polska" },
+                { text: "Przejażdżka na wielbłądzie i degustacja ciepłego chleba tabouna na farmie to nasze najlepsze wspomnienie z Sousse.", author: "Magdalena K.", origin: "Kraków, Polska" },
+                { text: "Magiczny zachód słońca na plaży w Sousse. Punktualny odbiór z naszego hotelu w Port El Kantaoui.", author: "Tomasz W.", origin: "Wrocław, Polska" }
             ]
         };
 
@@ -1098,6 +1251,11 @@
                 { q: "Ist die Hotelabholung inklusive?", a: "Ja, die kostenlose Hin- und Rückfahrt ab allen Hotels in Sousse, Port El Kantaoui und Hammam Sousse ist inbegriffen." },
                 { q: "Brauche ich einen Führerschein für das Quad?", a: "Nein, für unsere geführten Touren ist kein Führerschein erforderlich. Vor dem Start gibt es eine ausführliche Einweisung." },
                 { q: "Wie bezahle ich?", a: "Keine Online-Vorauszahlung nötig. Sie bezahlen direkt am Tag des Ausflugs in bar (EUR oder TND)." }
+            ],
+            pl: [
+                { q: "Czy odbiór z hotelu jest wliczony w cenę?", a: "Tak, bezpłatny transfer w obie strony obejmuje wszystkie hotele w Sousse, Port El Kantaoui i Hammam Sousse." },
+                { q: "Czy potrzebuję prawa jazdy do jazdy quadem?", a: "Nie, prawo jazdy nie jest wymagane na naszych wycieczkach z przewodnikiem. Przed startem odbywa się pełny instruktaż." },
+                { q: "Jak wygląda płatność?", a: "Nie wymagamy przedpłaty online. Płacisz gotówką (EUR lub TND) bezpośrednio w dniu wycieczki." }
             ]
         };
 
