@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="fr" class="scroll-smooth">
 <head>
@@ -5,1295 +6,901 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sousse Horizon Excursions | Guide Local & Aventures à Sousse</title>
 
-    <!-- SEO Google & Moteurs de recherche -->
-    <meta name="description" content="Excursions à Sousse & Port El Kantaoui : quad, chameau, ferme locale, El Jem, Carthage & Sidi Bou Saïd. Transfert hôtel inclus, réservation WhatsApp.">
-    <meta name="keywords" content="excursion Sousse, quad Sousse, Port El Kantaoui, balade chameau Sousse, El Jem depuis Sousse, Carthage Sidi Bou Said, guide local Sousse, Sousse excursions">
-    <meta name="author" content="Sousse Horizon Excursions">
-    <meta name="robots" content="index, follow">
+    <!-- SEO Google & Bing (145 caractères) -->
+    <meta name="description" content="Excursions à Sousse & Port El Kantaoui : quad, catamaran, cheval, dromadaire, El Jem, Carthage & Sidi Bou Saïd. Réservation directe WhatsApp.">
+    <meta name="keywords" content="excursion Sousse, quad Sousse, catamaran Sousse, Port El Kantaoui, balade chameau Sousse, équitation Sousse, El Jem depuis Sousse, Carthage Sidi Bou Said, guide local Sousse">
     <link rel="canonical" href="https://soussehorizon.com/">
 
-    <!-- Open Graph (Aperçu WhatsApp, Facebook, LinkedIn) -->
+    <!-- Aperçu WhatsApp / Facebook / Instagram (Open Graph) -->
     <meta property="og:title" content="Sousse Horizon Excursions | Guide Local & Aventures à Sousse">
-    <meta property="og:description" content="Quad, dromadaire, ferme locale, El Jem, Carthage & Sidi Bou Saïd avec transfert hôtel inclus à Sousse et Port El Kantaoui.">
+    <meta property="og:description" content="Quad, catamaran, cheval, dromadaire, El Jem, Carthage & Sidi Bou Saïd avec transfert hôtel inclus à Sousse et Port El Kantaoui.">
     <meta property="og:url" content="https://soussehorizon.com/">
     <meta property="og:type" content="website">
-    <meta property="og:locale" content="fr_FR">
-    <meta property="og:site_name" content="Sousse Horizon Excursions">
-    <meta property="og:image" content="https://soussehorizon.com/image1.avif">
-    <meta property="og:image:alt" content="Excursion en quad et aventures à Sousse et Port El Kantaoui">
-
-    <!-- Twitter / X Card -->
+    <meta property="og:image" content="https://soussehorizon.com/image19.avif">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Sousse Horizon Excursions | Guide Local & Aventures à Sousse">
-    <meta name="twitter:description" content="Quad, dromadaire, ferme locale, El Jem, Carthage & Sidi Bou Saïd avec transfert hôtel inclus à Sousse.">
-    <meta name="twitter:image" content="https://soussehorizon.com/image1.avif">
+    <meta name="twitter:description" content="Quad, catamaran, cheval, dromadaire, El Jem, Carthage & Sidi Bou Saïd avec transfert hôtel inclus à Sousse et Port El Kantaoui.">
+    <meta name="twitter:image" content="https://soussehorizon.com/image19.avif">
 
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Playfair Display -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
-    <!-- FontAwesome 6 CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
-    <!-- Palette personnalisée Sousse Méditerranéenne -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
-                    },
                     colors: {
-                        turquoise: {
-                            DEFAULT: '#0E6BA8',
-                            dark: '#094A75',
-                            light: '#1E88CC',
-                        },
-                        sand: {
-                            DEFAULT: '#F4EAE0',
-                            light: '#FAF5F0',
-                            dark: '#E0C9B2',
-                        },
-                        terracotta: {
-                            DEFAULT: '#D96B43',
-                            hover: '#BF5732',
-                            light: '#F29372',
-                        },
+                        ocean: '#0E6BA8',
+                        terracotta: '#D96B43',
+                        sand: '#FDF8F3',
+                        navy: '#0A2540'
                     }
                 }
             }
         }
     </script>
-
-    <style>
-        .hero-bg {
-            background-image: linear-gradient(to bottom, rgba(9, 74, 117, 0.52), rgba(15, 23, 42, 0.72)),
-                              url('image1.avif'),
-                              url('https://placehold.co/1920x1080/094A75/FFFFFF?text=Sousse+Horizon+Excursions');
-            background-size: cover;
-            background-position: center;
-        }
-        .card-hover {
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-        .card-hover:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 20px 25px -5px rgba(14, 107, 168, 0.14), 0 8px 10px -6px rgba(14, 107, 168, 0.08);
-        }
-        .lang-btn.active {
-            background-color: #D96B43;
-            color: #FFFFFF;
-            box-shadow: 0 2px 6px rgba(217, 107, 67, 0.35);
-        }
-    </style>
 </head>
-<body class="bg-sand-light text-slate-800 font-sans antialiased selection:bg-terracotta selection:text-white overflow-x-hidden">
+<body class="bg-sand text-slate-800 antialiased overflow-x-hidden">
 
-    <!-- 1. En-tête (Navbar) avec Sélecteur de Langue FR | EN | DE -->
-    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white/95 backdrop-blur-md shadow-sm border-b border-sand-dark/30">
+    <!-- BARRE DE NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-orange-100 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
+            <div class="flex items-center justify-between h-16">
                 <!-- Logo -->
-                <a href="#accueil" class="flex items-center space-x-3 group">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-turquoise to-terracotta flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-                        <i class="fa-solid fa-sun text-lg"></i>
+                <a href="#accueil" class="flex items-center gap-2.5 shrink-0">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-ocean to-terracotta flex items-center justify-center text-white text-xl shadow">
+                        ☀
                     </div>
                     <div>
-                        <span class="font-serif font-bold text-lg sm:text-xl text-turquoise-dark tracking-tight block leading-none">Sousse Horizon</span>
-                        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.2em] text-terracotta font-semibold block mt-1">Excursions</span>
+                        <span class="block font-bold text-navy leading-tight text-base sm:text-lg">Sousse Horizon</span>
+                        <span class="block text-[10px] tracking-[0.2em] font-semibold text-terracotta uppercase">Excursions</span>
                     </div>
                 </a>
 
-                <!-- Navigation Desktop -->
-                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-slate-700">
-                    <a href="#accueil" class="hover:text-terracotta transition-colors" data-i18n="nav_home">Accueil</a>
-                    <a href="#excursions" class="hover:text-terracotta transition-colors" data-i18n="nav_excursions">Excursions</a>
-                    <a href="#guide" class="hover:text-terracotta transition-colors" data-i18n="nav_guide">Votre Guide</a>
-                    <a href="#galerie" class="hover:text-terracotta transition-colors" data-i18n="nav_gallery">Galerie</a>
-                    <a href="#avis" class="hover:text-terracotta transition-colors" data-i18n="nav_reviews">Avis</a>
-                    <a href="#faq" class="hover:text-terracotta transition-colors" data-i18n="nav_faq">Infos & FAQ</a>
+                <!-- Liens Desktop -->
+                <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+                    <a href="#excursions" class="hover:text-ocean transition" data-i18n="nav_excursions">Excursions</a>
+                    <a href="#galerie" class="hover:text-ocean transition" data-i18n="nav_gallery">Galerie</a>
+                    <a href="#avis" class="hover:text-ocean transition" data-i18n="nav_reviews">Avis</a>
+                    <a href="#faq" class="hover:text-ocean transition" data-i18n="nav_faq">FAQ</a>
+                    <a href="#reserver" class="hover:text-ocean transition" data-i18n="nav_book">Réserver</a>
                 </nav>
 
-                <!-- Actions Desktop (Langues + Bouton Réserver) -->
-                <div class="hidden md:flex items-center space-x-4">
-                    <div class="flex items-center bg-sand rounded-full p-1 text-xs font-bold text-slate-700 border border-sand-dark/40" role="group" aria-label="Language switcher">
-                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn active px-2.5 py-1 rounded-full transition-all">🇫🇷 FR</button>
-                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full transition-all hover:text-terracotta">🇬🇧 EN</button>
-                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-2.5 py-1 rounded-full transition-all hover:text-terracotta">🇩🇪 DE</button>
-                        <button type="button" onclick="setLanguage('pl')" data-lang="pl" class="lang-btn px-2.5 py-1 rounded-full transition-all hover:text-terracotta">🇵🇱 PL</button>
+                <!-- Sélecteur de langue (Desktop + Mobile) & Menu Mobile -->
+                <div class="flex items-center gap-2">
+                    <div class="flex items-center bg-orange-50 border border-orange-100 rounded-full p-1 text-xs font-bold">
+                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn px-2.5 py-1 rounded-full transition">FR</button>
+                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full transition">EN</button>
+                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-2.5 py-1 rounded-full transition">DE</button>
+                        <button type="button" onclick="setLanguage('pl')" data-lang="pl" class="lang-btn px-2.5 py-1 rounded-full transition">PL</button>
                     </div>
-                    <button onclick="openReservationModal()" class="bg-terracotta hover:bg-terracotta-hover text-white font-semibold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all flex items-center gap-2 text-sm">
-                        <i class="fa-regular fa-calendar-check"></i>
-                        <span data-i18n="btn_book">Réserver</span>
-                    </button>
-                </div>
-
-                <!-- Actions Mobile -->
-                <div class="md:hidden flex items-center space-x-2">
-                    <div class="flex items-center bg-sand rounded-full p-0.5 text-[10px] font-bold border border-sand-dark/40">
-                        <button type="button" onclick="setLanguage('fr')" data-lang="fr" class="lang-btn active px-1.5 py-1 rounded-full">FR</button>
-                        <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-1.5 py-1 rounded-full">EN</button>
-                        <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-1.5 py-1 rounded-full">DE</button>
-                        <button type="button" onclick="setLanguage('pl')" data-lang="pl" class="lang-btn px-1.5 py-1 rounded-full">PL</button>
-                    </div>
-                    <button id="mobile-menu-btn" aria-label="Menu" class="p-2 rounded-xl text-turquoise-dark hover:bg-sand transition-colors">
-                        <i class="fa-solid fa-bars text-xl"></i>
+                    <button type="button" id="mobile-menu-btn" aria-label="Menu" class="md:hidden p-2 rounded-lg text-navy hover:bg-orange-50 transition">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
                     </button>
                 </div>
             </div>
         </div>
 
-        <!-- Menu Mobile Déroulant -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-sand-dark/30 px-4 pt-3 pb-6 space-y-2 shadow-xl">
-            <a href="#accueil" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_home">Accueil</a>
-            <a href="#excursions" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_excursions">Excursions</a>
-            <a href="#guide" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_guide">Votre Guide</a>
-            <a href="#galerie" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_gallery">Galerie</a>
-            <a href="#avis" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_reviews">Avis</a>
-            <a href="#faq" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-700 font-medium hover:bg-sand hover:text-terracotta" data-i18n="nav_faq">Infos & FAQ</a>
-            <button onclick="openReservationModal()" class="w-full mt-2 bg-terracotta text-white font-semibold py-3 rounded-xl shadow-md" data-i18n="btn_book_now">Réserver une excursion</button>
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-orange-100 px-4 py-3 space-y-2 text-sm font-medium">
+            <a href="#excursions" class="block py-2 hover:text-ocean" data-i18n="nav_excursions">Excursions</a>
+            <a href="#galerie" class="block py-2 hover:text-ocean" data-i18n="nav_gallery">Galerie</a>
+            <a href="#avis" class="block py-2 hover:text-ocean" data-i18n="nav_reviews">Avis</a>
+            <a href="#faq" class="block py-2 hover:text-ocean" data-i18n="nav_faq">FAQ</a>
+            <a href="#reserver" class="block py-2 text-terracotta font-semibold" data-i18n="nav_book">Réserver</a>
         </div>
     </header>
 
-    <!-- 2. Section Hero -->
-    <section id="accueil" class="hero-bg relative min-h-[90vh] flex items-center pt-20">
-        <div class="absolute inset-0 bg-gradient-to-r from-turquoise-dark/85 via-turquoise-dark/45 to-transparent"></div>
-        
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
-            <div class="max-w-2xl">
-                <div class="inline-flex items-center gap-2 bg-white/15 backdrop-blur-md border border-white/25 text-sand px-4 py-1.5 rounded-full text-xs sm:text-sm font-medium mb-6">
-                    <i class="fa-solid fa-location-dot text-terracotta-light"></i>
-                    <span data-i18n="hero_badge">Guide local certifié • Exclusivement à Sousse & Port El Kantaoui</span>
-                </div>
-                
-                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6 drop-shadow-sm" data-i18n="hero_title">
-                    Vivez Sousse <span class="text-sand italic">autrement</span> : mer, forêts et traditions.
-                </h1>
-                
-                <p class="text-lg sm:text-xl text-slate-100/95 mb-8 leading-relaxed font-light" data-i18n="hero_subtitle">
-                    Aventures en quad entre les oliveraies et la forêt de Kalaa Kebira, balade à dos de chameau avec visite de ferme locale, équitation au coucher du soleil et Médina privée.
-                </p>
-                
-                <div class="flex flex-col sm:flex-row gap-4">
-                    <a href="#excursions" class="inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white font-semibold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all text-base">
-                        <span data-i18n="hero_cta_explore">Découvrir nos excursions</span>
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-                    <button onclick="openReservationModal()" class="inline-flex items-center justify-center gap-2 bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/40 text-white font-semibold px-8 py-4 rounded-full transition-all text-base">
-                        <i class="fa-brands fa-whatsapp text-xl text-green-400"></i>
-                        <span data-i18n="hero_cta_whatsapp">Réservation WhatsApp</span>
-                    </button>
-                </div>
-
-                <!-- Chiffres clés -->
-                <div class="mt-12 grid grid-cols-3 gap-6 pt-8 border-t border-white/20 max-w-lg">
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-bold text-white font-serif">+8 ans</p>
-                        <p class="text-xs sm:text-sm text-sand/90" data-i18n="stat_exp">D'expérience à Sousse</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-bold text-white font-serif">4.9/5</p>
-                        <p class="text-xs sm:text-sm text-sand/90" data-i18n="stat_rating">Avis voyageurs</p>
-                    </div>
-                    <div>
-                        <p class="text-2xl sm:text-3xl font-bold text-white font-serif">100%</p>
-                        <p class="text-xs sm:text-sm text-sand/90" data-i18n="stat_pickup">Transfert hôtel inclus</p>
-                    </div>
-                </div>
-            </div>
+    <!-- SECTION HERO -->
+    <section id="accueil" class="relative bg-navy text-white overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="image19.avif" data-base="image19" onerror="handleImageFallback(this, 'https://placehold.co/1600x900/0A2540/FFFFFF?text=Sousse+Horizon+Excursions')" alt="Sousse Horizon Excursions" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-t from-navy via-navy/60 to-navy/30"></div>
         </div>
-    </section>
-
-    <!-- 3. Section Catalogue des Excursions (Sousse uniquement) -->
-    <section id="excursions" class="py-20 sm:py-24 bg-sand-light">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-terracotta font-semibold text-sm uppercase tracking-widest" data-i18n="cat_eyebrow">Catalogue d'activités</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-turquoise-dark mt-2 mb-4" data-i18n="cat_title">Nos Excursions à Sousse</h2>
-                <p class="text-slate-600 text-base sm:text-lg" data-i18n="cat_subtitle">
-                    Toutes nos sorties incluent la prise en charge aller-retour depuis votre hôtel à Sousse, Port El Kantaoui ou Hammam Sousse.
-                </p>
-            </div>
-
-            <!-- Filtres par Catégorie -->
-            <div class="flex flex-wrap justify-center gap-3 mb-12" id="category-filters">
-                <button data-category="all" class="cat-btn active px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-turquoise text-white shadow-md" data-i18n="filter_all">
-                    Toutes
-                </button>
-                <button data-category="quad" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-sand-dark/50 hover:border-terracotta" data-i18n="filter_quad">
-                    Quad & Aventure
-                </button>
-                <button data-category="nature" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-sand-dark/50 hover:border-terracotta" data-i18n="filter_nature">
-                    Nature & Animaux
-                </button>
-                <button data-category="tradition" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-sand-dark/50 hover:border-terracotta" data-i18n="filter_tradition">
-                    Tradition
-                </button>
-                <button data-category="culture" class="cat-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-white text-slate-700 border border-sand-dark/50 hover:border-terracotta" data-i18n="filter_culture">
-                    Culture & Circuits
-                </button>
-            </div>
-
-            <!-- Grille dynamique des Excursions -->
-            <div id="excursions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Injecté par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. Section "À propos de votre guide" -->
-    <section id="guide" class="py-20 bg-white border-y border-sand-dark/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <!-- Visuel -->
-                <div class="relative">
-                    <div class="rounded-3xl overflow-hidden shadow-xl border-4 border-sand">
-                        <img src="image2.avif" 
-                             onerror="this.src='https://placehold.co/800x600/0E6BA8/FFFFFF?text=Pause+The+Sousse'"
-                             alt="Pause thé conviviale avec le guide à Sousse" class="w-full h-80 sm:h-96 object-cover">
-                    </div>
-                    <div class="absolute -bottom-5 -right-5 bg-terracotta text-white p-5 rounded-2xl shadow-lg hidden sm:block">
-                        <p class="font-serif text-2xl font-bold">100%</p>
-                        <p class="text-xs font-medium uppercase tracking-wider" data-i18n="guide_badge">Local & Certifié</p>
-                    </div>
-                </div>
-
-                <!-- Texte -->
-                <div>
-                    <span class="text-terracotta font-semibold text-sm uppercase tracking-widest" data-i18n="guide_eyebrow">Votre Guide Local</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-turquoise-dark mt-2 mb-5" data-i18n="guide_title">L'hospitalité authentique du Sahel tunisien</h2>
-                    <p class="text-slate-600 leading-relaxed mb-6" data-i18n="guide_text">
-                        Né et élevé à Sousse, je partage ma passion pour ma région depuis plus de 8 ans. Loin des circuits touristiques bondés, je vous emmène à la découverte de nos oliveraies familiales à Kalaa Kebira, de nos sentiers forestiers secrets, de la côte d'Hergla et des trésors cachés de la Médina de Sousse.
-                    </p>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                        <div class="flex items-start gap-3 bg-sand-light p-4 rounded-2xl">
-                            <i class="fa-solid fa-van-shuttle text-turquoise text-xl mt-0.5"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-800 text-sm" data-i18n="feat1_title">Pick-up inclus</h4>
-                                <p class="text-xs text-slate-600" data-i18n="feat1_desc">Sousse, Port El Kantaoui & Hammam Sousse.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3 bg-sand-light p-4 rounded-2xl">
-                            <i class="fa-solid fa-language text-terracotta text-xl mt-0.5"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-800 text-sm" data-i18n="feat2_title">Guide trilingue</h4>
-                                <p class="text-xs text-slate-600" data-i18n="feat2_desc">Français, Anglais et Allemand courants.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3 bg-sand-light p-4 rounded-2xl">
-                            <i class="fa-solid fa-users text-turquoise text-xl mt-0.5"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-800 text-sm" data-i18n="feat3_title">Petits groupes</h4>
-                                <p class="text-xs text-slate-600" data-i18n="feat3_desc">Sorties privées ou en petit comité.</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start gap-3 bg-sand-light p-4 rounded-2xl">
-                            <i class="fa-solid fa-shield-halved text-terracotta text-xl mt-0.5"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-800 text-sm" data-i18n="feat4_title">Paiement sur place</h4>
-                                <p class="text-xs text-slate-600" data-i18n="feat4_desc">Annulation gratuite jusqu'à 24h avant.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4b. Nouvelle Section Galerie Photos Interactive (Lightbox) -->
-    <section id="galerie" class="py-20 bg-sand-light border-b border-sand-dark/30">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-terracotta font-semibold text-sm uppercase tracking-widest" data-i18n="gal_eyebrow">Souvenirs de Sousse</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-turquoise-dark mt-2 mb-4" data-i18n="gal_title">Galerie Photos</h2>
-                <p class="text-slate-600 text-base sm:text-lg" data-i18n="gal_subtitle">
-                    Découvrez nos plus beaux moments entre oliveraies, forêts de Kalaa Kebira, ferme locale et lagune aux flamants roses. Cliquez sur une photo pour l'agrandir.
-                </p>
-            </div>
-
-            <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-                <!-- Injecté par JavaScript -->
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. Section Témoignages -->
-    <section id="avis" class="py-20 bg-turquoise-dark text-white relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-96 h-96 bg-terracotta/15 rounded-full blur-3xl -mr-24 -mt-24"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <span class="text-sand font-semibold text-sm uppercase tracking-widest" data-i18n="rev_eyebrow">Témoignages</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-2" data-i18n="rev_title">Ils ont exploré Sousse avec nous</h2>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="reviews-grid">
-                <!-- Injecté dynamiquement selon la langue -->
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. Section Infos & FAQ -->
-    <section id="faq" class="py-20 bg-sand-light">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <span class="text-terracotta font-semibold text-sm uppercase tracking-widest" data-i18n="faq_eyebrow">Questions fréquentes</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-turquoise-dark mt-2" data-i18n="faq_title">Bon à savoir avant de partir</h2>
-            </div>
-
-            <div class="space-y-4" id="faq-container">
-                <!-- Injecté dynamiquement selon la langue -->
-            </div>
-        </div>
-    </section>
-
-    <!-- Bannière CTA -->
-    <section class="py-16 bg-gradient-to-r from-terracotta to-terracotta-hover text-white">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-4" data-i18n="cta_title">Prêt pour l'aventure à Sousse ?</h2>
-            <p class="text-white/90 text-lg mb-8 max-w-2xl mx-auto" data-i18n="cta_subtitle">
-                Réservez votre créneau en 30 secondes et recevez une confirmation directe sur WhatsApp.
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 text-center">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-white/15 backdrop-blur text-xs font-semibold tracking-wider uppercase mb-5" data-i18n="hero_badge">
+                Guide local certifié • Sousse &amp; Port El Kantaoui
+            </span>
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight" data-i18n="hero_title">
+                Vivez des aventures authentiques à Sousse et en Tunisie
+            </h1>
+            <p class="mt-5 text-base sm:text-lg text-slate-200 max-w-2xl mx-auto" data-i18n="hero_subtitle">
+                Quad, catamaran, cheval, dromadaire, El Jem, Carthage &amp; Sidi Bou Saïd. Petits groupes et réservation rapide sur WhatsApp.
             </p>
-            <button onclick="openReservationModal()" class="bg-white text-terracotta hover:bg-sand-light font-bold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all inline-flex items-center gap-3 text-base">
-                <i class="fa-brands fa-whatsapp text-2xl text-green-600"></i>
-                <span data-i18n="cta_btn">Réserver maintenant</span>
-            </button>
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="#excursions" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-terracotta hover:bg-orange-600 text-white font-semibold shadow-lg transition" data-i18n="hero_cta_explore">
+                    Découvrir nos excursions
+                </a>
+                <a href="#reserver" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur text-white font-semibold border border-white/30 transition" data-i18n="hero_cta_book">
+                    Réserver sur WhatsApp
+                </a>
+            </div>
         </div>
     </section>
 
-    <!-- 7. Footer -->
-    <footer class="bg-slate-900 text-slate-300 pt-14 pb-8">
+    <!-- SECTION EXCURSIONS & FILTRES -->
+    <section id="excursions" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <h2 class="text-3xl sm:text-4xl font-bold text-navy" data-i18n="excursions_title">Nos Excursions &amp; Circuits</h2>
+            <p class="mt-3 text-slate-600" data-i18n="excursions_subtitle">Choisissez votre aventure et réservez directement en quelques secondes.</p>
+        </div>
+
+        <!-- Onglets de filtre -->
+        <div id="filter-tabs" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
+            <button type="button" onclick="filterExcursions('all')" data-filter="all" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition" data-i18n="filter_all">Toutes</button>
+            <button type="button" onclick="filterExcursions('quad')" data-filter="quad" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition" data-i18n="filter_quad">Quad &amp; Aventure</button>
+            <button type="button" onclick="filterExcursions('nature')" data-filter="nature" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition" data-i18n="filter_nature">Nature &amp; Mer</button>
+            <button type="button" onclick="filterExcursions('tradition')" data-filter="tradition" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition" data-i18n="filter_tradition">Tradition</button>
+            <button type="button" onclick="filterExcursions('culture')" data-filter="culture" class="filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition" data-i18n="filter_culture">Culture &amp; Circuits</button>
+        </div>
+
+        <!-- Grille des excursions -->
+        <div id="excursions-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"></div>
+    </section>
+
+    <!-- SECTION GALERIE -->
+    <section id="galerie" class="py-16 sm:py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-slate-800">
-                <div>
-                    <div class="flex items-center space-x-3 mb-4">
-                        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-turquoise to-terracotta flex items-center justify-center text-white">
-                            <i class="fa-solid fa-sun"></i>
-                        </div>
-                        <span class="font-serif font-bold text-xl text-white">Sousse Horizon Excursions</span>
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy" data-i18n="gallery_title">Galerie Photos</h2>
+                <p class="mt-3 text-slate-600" data-i18n="gallery_subtitle">Aperçu de nos sorties autour de Sousse, El Jem et Sidi Bou Saïd.</p>
+            </div>
+            <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
+        </div>
+    </section>
+
+    <!-- SECTION AVIS CLIENTS -->
+    <section id="avis" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <h2 class="text-3xl sm:text-4xl font-bold text-navy" data-i18n="reviews_title">Avis de nos voyageurs</h2>
+        </div>
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- SECTION FAQ -->
+    <section id="faq" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-navy" data-i18n="faq_title">Questions fréquentes</h2>
+            </div>
+            <div id="faq-list" class="space-y-4"></div>
+        </div>
+    </section>
+
+    <!-- SECTION RÉSERVATION WHATSAPP -->
+    <section id="reserver" class="py-16 sm:py-20 bg-gradient-to-br from-navy to-ocean text-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl sm:text-4xl font-bold" data-i18n="book_title">Réserver votre excursion</h2>
+                <p class="mt-2 text-slate-200" data-i18n="book_subtitle">Remplissez le formulaire et envoyez votre demande directement sur WhatsApp.</p>
+            </div>
+
+            <form id="booking-form" class="bg-white text-slate-800 rounded-2xl p-6 sm:p-8 shadow-2xl space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold mb-1.5" data-i18n="form_name">Nom complet</label>
+                        <input type="text" id="book-name" required placeholder="Ex: Marie Dupont" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 focus:ring-2 focus:ring-ocean focus:outline-none">
                     </div>
-                    <p class="text-sm text-slate-400 leading-relaxed" data-i18n="footer_desc">
-                        Votre guide local de confiance à Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira et Hergla.
-                    </p>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1.5" data-i18n="form_hotel">Hôtel / Adresse à Sousse</label>
+                        <input type="text" id="book-hotel" required placeholder="Ex: Mövenpick Sousse" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 focus:ring-2 focus:ring-ocean focus:outline-none">
+                    </div>
                 </div>
 
                 <div>
-                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider" data-i18n="footer_links">Navigation</h4>
-                    <ul class="space-y-2 text-sm">
-                        <li><a href="#accueil" class="hover:text-terracotta-light transition-colors" data-i18n="nav_home">Accueil</a></li>
-                        <li><a href="#excursions" class="hover:text-terracotta-light transition-colors" data-i18n="nav_excursions">Excursions</a></li>
-                        <li><a href="#guide" class="hover:text-terracotta-light transition-colors" data-i18n="nav_guide">Votre Guide</a></li>
-                        <li><a href="#faq" class="hover:text-terracotta-light transition-colors" data-i18n="nav_faq">Infos & FAQ</a></li>
-                    </ul>
+                    <label class="block text-sm font-semibold mb-1.5" data-i18n="form_activity">Excursion choisie</label>
+                    <select id="book-activity" onchange="calculateTotal()" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 focus:ring-2 focus:ring-ocean focus:outline-none bg-white"></select>
                 </div>
 
-                <div>
-                    <h4 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider" data-i18n="footer_contact">Contact</h4>
-                    <ul class="space-y-2.5 text-sm">
-                        <li class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-terracotta"></i> <span>Sousse & Port El Kantaoui, Tunisie</span></li>
-                        <li class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-green-400"></i> <span>+216 20 910 674</span></li>
-                        <li class="flex items-center gap-3"><i class="fa-regular fa-envelope text-terracotta"></i> <span>contact@soussehorizon.com</span></li>
-                    </ul>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold mb-1.5" data-i18n="form_date">Date souhaitée</label>
+                        <input type="date" id="book-date" required class="w-full rounded-xl border border-slate-300 px-4 py-2.5 focus:ring-2 focus:ring-ocean focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-1.5" data-i18n="form_guests">Nombre de personnes / quads</label>
+                        <input type="number" id="book-guests" min="1" max="30" value="2" oninput="calculateTotal()" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 focus:ring-2 focus:ring-ocean focus:outline-none">
+                    </div>
                 </div>
-            </div>
 
-            <div class="pt-8 text-center text-xs text-slate-500">
-                <p>&copy; 2026 Sousse Horizon Excursions. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
-            </div>
+                <div class="bg-sand rounded-xl p-4 flex items-center justify-between border border-orange-100">
+                    <span class="font-semibold text-navy" data-i18n="form_total">Estimation à partir de :</span>
+                    <span id="book-total" class="text-2xl font-extrabold text-terracotta">30 €</span>
+                </div>
+
+                <button type="submit" class="w-full py-3.5 rounded-xl bg-green-600 hover:bg-green-700 text-white font-bold text-lg shadow-lg transition flex items-center justify-center gap-2">
+                    <span>💬</span>
+                    <span data-i18n="form_submit">Envoyer sur WhatsApp</span>
+                </button>
+
+                <div class="flex flex-wrap items-center justify-center gap-4 pt-2 text-sm text-slate-600">
+                    <a href="tel:+21620910674" class="hover:text-ocean font-medium">📞 +216 20 910 674</a>
+                    <a href="mailto:contact@soussehorizon.com" class="hover:text-ocean font-medium">✉️ contact@soussehorizon.com</a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- PIED DE PAGE -->
+    <footer class="bg-navy text-slate-300 py-8 text-center text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="font-semibold text-white">Sousse Horizon Excursions</p>
+            <p class="mt-1">Sousse &amp; Port El Kantaoui, Tunisie • WhatsApp : +216 20 910 674</p>
+            <p class="mt-2 text-xs text-slate-400">&copy; 2027 Sousse Horizon Excursions. Tous droits réservés.</p>
         </div>
     </footer>
 
-    <!-- 8. Modal de Réservation WhatsApp Trilingue -->
-    <div id="reservation-modal" class="fixed inset-0 z-50 hidden overflow-y-auto" aria-labelledby="modal-title" role="dialog" aria-modal="true">
-        <div class="flex items-center justify-center min-h-screen p-4 sm:p-6">
-            <div onclick="closeReservationModal()" class="fixed inset-0 bg-slate-900/75 backdrop-blur-sm"></div>
-
-            <div class="relative bg-white rounded-3xl shadow-2xl w-full max-w-2xl overflow-hidden z-10 border border-sand-dark/40 my-8">
-                <!-- En-tête -->
-                <div class="bg-turquoise-dark text-white px-6 py-5 flex items-center justify-between">
-                    <div>
-                        <h3 id="modal-title" class="font-serif text-2xl font-bold" data-i18n="modal_title">Réserver votre excursion</h3>
-                        <p class="text-xs text-sand/90 mt-0.5" data-i18n="modal_subtitle">Paiement sur place • Annulation gratuite 24h avant</p>
-                    </div>
-                    <button onclick="closeReservationModal()" aria-label="Close" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center">
-                        <i class="fa-solid fa-xmark text-lg"></i>
-                    </button>
-                </div>
-
-                <!-- Formulaire -->
-                <div id="booking-form-container" class="p-6 sm:p-8 max-h-[82vh] overflow-y-auto">
-                    <form id="booking-form" class="space-y-5">
-                        <!-- Choix de l'excursion -->
-                        <div>
-                            <label for="book-activity" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" data-i18n="label_activity">Excursion *</label>
-                            <select id="book-activity" required class="w-full rounded-xl border border-slate-300 bg-sand-light/60 px-4 py-3 text-sm focus:border-turquoise focus:ring-2 focus:ring-turquoise/20 outline-none"></select>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <!-- Date -->
-                            <div>
-                                <label for="book-date" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" data-i18n="label_date">Date souhaitée *</label>
-                                <input type="date" id="book-date" required class="w-full rounded-xl border border-slate-300 bg-sand-light/60 px-4 py-3 text-sm focus:border-turquoise outline-none">
-                            </div>
-                            <!-- Créneau horaire -->
-                            <div>
-                                <label for="book-slot" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" data-i18n="label_slot">Créneau horaire *</label>
-                                <select id="book-slot" required class="w-full rounded-xl border border-slate-300 bg-sand-light/60 px-4 py-3 text-sm focus:border-turquoise outline-none">
-                                    <option value="morning" data-i18n="slot_morning">Matin (09h00)</option>
-                                    <option value="afternoon" data-i18n="slot_afternoon">Après-midi (14h00)</option>
-                                    <option value="sunset" data-i18n="slot_sunset">Coucher du soleil (17h00)</option>
-                                </select>
-                            </div>
-                        </div>
-
-                        <!-- Participants & Calcul Prix -->
-                        <div class="bg-sand-light rounded-2xl p-4 border border-sand-dark/50">
-                            <div class="grid grid-cols-2 gap-4 mb-4">
-                                <div>
-                                    <label for="book-adults" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="label_adults">Adultes (12+ ans)</label>
-                                    <input type="number" id="book-adults" min="1" max="20" value="2" required class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-center font-semibold focus:border-terracotta outline-none">
-                                </div>
-                                <div>
-                                    <label for="book-children" class="block text-xs font-bold text-slate-700 mb-1" data-i18n="label_children">Enfants (-50%)</label>
-                                    <input type="number" id="book-children" min="0" max="15" value="0" class="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-center font-semibold focus:border-terracotta outline-none">
-                                </div>
-                            </div>
-                            <div class="flex items-center justify-between pt-3 border-t border-sand-dark/40">
-                                <span class="text-sm font-semibold text-turquoise-dark" data-i18n="label_total">Total estimé :</span>
-                                <div class="text-right">
-                                    <span id="price-eur" class="text-2xl font-bold text-terracotta">0 €</span>
-                                    <span id="price-tnd" class="block text-xs text-slate-500 font-medium">≈ 0 TND</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <!-- Nom complet -->
-                            <div>
-                                <label for="book-name" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" data-i18n="label_name">Nom complet *</label>
-                                <input type="text" id="book-name" placeholder="Ex: Marie Dupont" required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm focus:border-turquoise outline-none">
-                            </div>
-                            <!-- Hôtel à Sousse -->
-                            <div>
-                                <label for="book-hotel" class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5" data-i18n="label_hotel">Hôtel à Sousse / Port El Kantaoui *</label>
-                                <input type="text" id="book-hotel" placeholder="Ex: Marhaba, El Mouradi..." required class="w-full rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm focus:border-turquoise outline-none">
-                            </div>
-                        </div>
-
-                        <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-xl shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2 text-base">
-                            <i class="fa-brands fa-whatsapp text-xl"></i>
-                            <span data-i18n="btn_generate_wa">Générer le message WhatsApp</span>
-                        </button>
-                    </form>
-                </div>
-
-                <!-- Écran de Confirmation -->
-                <div id="booking-confirmation" class="hidden p-6 sm:p-8 text-center">
-                    <div class="w-16 h-16 mx-auto rounded-full bg-green-100 text-green-600 flex items-center justify-center text-3xl mb-4">
-                        <i class="fa-solid fa-check"></i>
-                    </div>
-                    <h4 class="font-serif text-2xl font-bold text-turquoise-dark mb-2" data-i18n="confirm_title">Message prêt !</h4>
-                    <p class="text-slate-600 text-sm mb-6" data-i18n="confirm_desc">
-                        Vérifiez le récapitulatif ci-dessous puis cliquez sur le bouton pour l'envoyer à votre guide sur WhatsApp.
-                    </p>
-                    
-                    <div id="summary-box" class="bg-sand-light rounded-2xl p-5 text-left text-sm space-y-2 border border-sand-dark/50 mb-6 text-slate-700"></div>
-
-                    <div class="flex flex-col sm:flex-row gap-3">
-                        <a id="whatsapp-send-btn" href="#" target="_blank" rel="noopener" class="flex-1 bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-6 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
-                            <i class="fa-brands fa-whatsapp text-xl"></i>
-                            <span data-i18n="btn_send_wa">Envoyer sur WhatsApp</span>
-                        </a>
-                        <button onclick="resetBookingForm()" class="px-6 py-3.5 rounded-xl border border-slate-300 text-slate-700 font-semibold hover:bg-slate-50 transition-colors" data-i18n="btn_edit">
-                            Modifier
-                        </button>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- 9. Lightbox Galerie Photos -->
-    <div id="lightbox-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-slate-950/92 backdrop-blur-sm p-4" role="dialog" aria-modal="true">
-        <button onclick="closeLightbox()" aria-label="Fermer" class="absolute top-5 right-5 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors z-10">
-            <i class="fa-solid fa-xmark text-xl"></i>
-        </button>
-
-        <button onclick="changeLightbox(-1)" aria-label="Précédent" class="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors z-10">
-            <i class="fa-solid fa-chevron-left text-lg"></i>
-        </button>
-
-        <div class="max-w-5xl w-full flex flex-col items-center">
-            <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto max-w-full rounded-2xl shadow-2xl object-contain border border-white/10">
-            <div class="mt-4 text-center">
-                <p id="lightbox-caption" class="text-white font-serif text-lg sm:text-xl"></p>
-                <p id="lightbox-counter" class="text-sand/80 text-xs mt-1"></p>
-            </div>
-        </div>
-
-        <button onclick="changeLightbox(1)" aria-label="Suivant" class="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/25 text-white flex items-center justify-center transition-colors z-10">
-            <i class="fa-solid fa-chevron-right text-lg"></i>
-        </button>
-    </div>
-
-    <!-- JavaScript Trilingue (FR / EN / DE) & Logique Applicative -->
+    <!-- SCRIPT PRINCIPAL -->
     <script>
         const GUIDE_WHATSAPP = "21620910674";
-        const EUR_TO_TND = 3.35;
-
         let currentLang = 'fr';
-        let selectedCategory = 'all';
-        let currentLightboxIndex = 0;
+        let currentFilter = 'all';
 
-        // Dictionnaire complet FR / EN / DE
+        // Secours automatique d'extension (.avif -> .jpg -> .jpeg -> .png -> fallback)
+        function handleImageFallback(img, fallbackUrl) {
+            const base = img.getAttribute('data-base');
+            const exts = ['avif', 'jpg', 'jpeg', 'png'];
+            let step = parseInt(img.getAttribute('data-step') || '0', 10);
+            if (base && step < exts.length - 1) {
+                step++;
+                img.setAttribute('data-step', String(step));
+                img.src = `${base}.${exts[step]}`;
+            } else {
+                img.onerror = null;
+                img.src = fallbackUrl;
+            }
+        }
+
         const i18n = {
             fr: {
-                nav_home: "Accueil",
                 nav_excursions: "Excursions",
-                nav_guide: "Votre Guide",
                 nav_gallery: "Galerie",
                 nav_reviews: "Avis",
-                nav_faq: "Infos & FAQ",
-                btn_book: "Réserver",
-                btn_book_now: "Réserver une excursion",
-                hero_badge: "Guide local certifié • Exclusivement à Sousse & Port El Kantaoui",
-                hero_title: 'Vivez Sousse <span class="text-sand italic">autrement</span> : mer, forêts et traditions.',
-                hero_subtitle: "Aventures en quad entre les oliveraies et la forêt de Kalaa Kebira, balade à dos de chameau avec visite de ferme locale, équitation au coucher du soleil et Médina privée.",
+                nav_faq: "FAQ",
+                nav_book: "Réserver",
+                hero_badge: "Guide local certifié • Sousse & Port El Kantaoui",
+                hero_title: "Vivez des aventures authentiques à Sousse et en Tunisie",
+                hero_subtitle: "Quad, catamaran, cheval, dromadaire, El Jem, Carthage & Sidi Bou Saïd. Petits groupes et réservation rapide sur WhatsApp.",
                 hero_cta_explore: "Découvrir nos excursions",
-                hero_cta_whatsapp: "Réservation WhatsApp",
-                stat_exp: "D'expérience à Sousse",
-                stat_rating: "Avis voyageurs",
-                stat_pickup: "Transfert hôtel inclus",
-                cat_eyebrow: "Catalogue d'activités",
-                cat_title: "Nos Excursions à Sousse",
-                cat_subtitle: "Toutes nos sorties incluent la prise en charge aller-retour depuis votre hôtel à Sousse, Port El Kantaoui ou Hammam Sousse.",
+                hero_cta_book: "Réserver sur WhatsApp",
+                excursions_title: "Nos Excursions & Circuits",
+                excursions_subtitle: "Choisissez votre aventure et réservez directement en quelques secondes.",
                 filter_all: "Toutes",
                 filter_quad: "Quad & Aventure",
-                filter_nature: "Nature & Animaux",
+                filter_nature: "Nature & Mer",
                 filter_tradition: "Tradition",
                 filter_culture: "Culture & Circuits",
-                card_from: "À partir de",
-                card_per_person: "/ pers.",
-                guide_badge: "Local & Certifié",
-                guide_eyebrow: "Votre Guide Local",
-                guide_title: "L'hospitalité authentique du Sahel tunisien",
-                guide_text: "Né et élevé à Sousse, je partage ma passion pour ma région depuis plus de 8 ans. Loin des circuits touristiques bondés, je vous emmène à la découverte de nos oliveraies familiales à Kalaa Kebira, de nos sentiers forestiers secrets, de la côte d'Hergla et des trésors cachés de la Médina de Sousse.",
-                feat1_title: "Pick-up inclus",
-                feat1_desc: "Sousse, Port El Kantaoui & Hammam Sousse.",
-                feat2_title: "Guide trilingue",
-                feat2_desc: "Français, Anglais et Allemand courants.",
-                feat3_title: "Petits groupes",
-                feat3_desc: "Sorties privées ou en petit comité.",
-                feat4_title: "Paiement sur place",
-                feat4_desc: "Annulation gratuite jusqu'à 24h avant.",
-                gal_eyebrow: "Souvenirs de Sousse",
-                gal_title: "Galerie Photos",
-                gal_subtitle: "Découvrez nos plus beaux moments entre oliveraies, forêts de Kalaa Kebira, ferme locale et lagune aux flamants roses. Cliquez sur une photo pour l'agrandir.",
-                rev_eyebrow: "Témoignages",
-                rev_title: "Ils ont exploré Sousse avec nous",
-                faq_eyebrow: "Questions fréquentes",
-                faq_title: "Bon à savoir avant de partir",
-                cta_title: "Prêt pour l'aventure à Sousse ?",
-                cta_subtitle: "Réservez votre créneau en 30 secondes et recevez une confirmation directe sur WhatsApp.",
-                cta_btn: "Réserver maintenant",
-                footer_desc: "Votre guide local de confiance à Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira et Hergla.",
-                footer_links: "Navigation",
-                footer_contact: "Contact",
-                footer_rights: "Tous droits réservés.",
-                modal_title: "Réserver votre excursion",
-                modal_subtitle: "Paiement sur place • Annulation gratuite 24h avant",
-                label_activity: "Excursion *",
-                label_date: "Date souhaitée *",
-                label_slot: "Créneau horaire *",
-                slot_morning: "Matin (09h00)",
-                slot_afternoon: "Après-midi (14h00)",
-                slot_sunset: "Coucher du soleil (17h00)",
-                label_adults: "Adultes (12+ ans)",
-                label_children: "Enfants (-50%)",
-                label_total: "Total estimé :",
-                label_name: "Nom complet *",
-                label_hotel: "Hôtel à Sousse / Port El Kantaoui *",
-                btn_generate_wa: "Générer le message WhatsApp",
-                confirm_title: "Message prêt !",
-                confirm_desc: "Vérifiez le récapitulatif ci-dessous puis cliquez sur le bouton pour l'envoyer à votre guide sur WhatsApp.",
-                btn_send_wa: "Envoyer sur WhatsApp",
-                btn_edit: "Modifier",
-                wa_greeting: "Bonjour Sousse Horizon Excursions ! 👋\nJe souhaite réserver une excursion :",
-                wa_excursion: "Excursion",
-                wa_date: "Date",
-                wa_slot: "Créneau",
-                wa_guests: "Participants",
-                wa_adults: "adulte(s)",
-                wa_children: "enfant(s)",
-                wa_total: "Total estimé",
-                wa_name: "Nom",
-                wa_hotel: "Hôtel (pick-up)"
+                btn_book: "Réserver",
+                from_price: "À partir de",
+                gallery_title: "Galerie Photos",
+                gallery_subtitle: "Aperçu de nos sorties autour de Sousse, El Jem et Sidi Bou Saïd.",
+                reviews_title: "Avis de nos voyageurs",
+                faq_title: "Questions fréquentes",
+                book_title: "Réserver votre excursion",
+                book_subtitle: "Remplissez le formulaire et envoyez votre demande directement sur WhatsApp.",
+                form_name: "Nom complet",
+                form_hotel: "Hôtel / Adresse à Sousse",
+                form_activity: "Excursion choisie",
+                form_date: "Date souhaitée",
+                form_guests: "Nombre de personnes / quads",
+                form_total: "Estimation à partir de :",
+                form_submit: "Envoyer sur WhatsApp"
             },
             en: {
-                nav_home: "Home",
                 nav_excursions: "Excursions",
-                nav_guide: "Your Guide",
                 nav_gallery: "Gallery",
                 nav_reviews: "Reviews",
-                nav_faq: "Info & FAQ",
-                btn_book: "Book Now",
-                btn_book_now: "Book an Excursion",
-                hero_badge: "Certified Local Guide • Exclusively in Sousse & Port El Kantaoui",
-                hero_title: 'Experience Sousse <span class="text-sand italic">differently</span>: sea, forests & traditions.',
-                hero_subtitle: "Quad bike adventures through olive groves and Kalaa Kebira forest, camel rides with local farm visits, sunset horseback riding, and private Medina tours.",
-                hero_cta_explore: "Explore Excursions",
-                hero_cta_whatsapp: "WhatsApp Booking",
-                stat_exp: "Years in Sousse",
-                stat_rating: "Traveler Rating",
-                stat_pickup: "Hotel Pickup Included",
-                cat_eyebrow: "Activity Catalog",
-                cat_title: "Our Excursions in Sousse",
-                cat_subtitle: "All tours include round-trip pickup from your hotel in Sousse, Port El Kantaoui, or Hammam Sousse.",
+                nav_faq: "FAQ",
+                nav_book: "Book Now",
+                hero_badge: "Certified local guide • Sousse & Port El Kantaoui",
+                hero_title: "Experience authentic adventures in Sousse and Tunisia",
+                hero_subtitle: "Quad, catamaran, horse riding, camel, El Jem, Carthage & Sidi Bou Said. Small groups and fast WhatsApp booking.",
+                hero_cta_explore: "Explore excursions",
+                hero_cta_book: "Book on WhatsApp",
+                excursions_title: "Our Excursions & Tours",
+                excursions_subtitle: "Choose your adventure and book directly in seconds.",
                 filter_all: "All",
                 filter_quad: "Quad & Adventure",
-                filter_nature: "Nature & Animals",
+                filter_nature: "Nature & Sea",
                 filter_tradition: "Tradition",
                 filter_culture: "Culture & Tours",
-                card_from: "From",
-                card_per_person: "/ person",
-                guide_badge: "Local & Certified",
-                guide_eyebrow: "Your Local Guide",
-                guide_title: "Authentic Tunisian Sahel hospitality",
-                guide_text: "Born and raised in Sousse, I have been sharing my passion for my hometown for over 8 years. Away from crowded tourist buses, I take you to family olive groves in Kalaa Kebira, secret forest trails, the peaceful coast of Hergla, and the hidden gems of Sousse Medina.",
-                feat1_title: "Pickup Included",
-                feat1_desc: "Sousse, Port El Kantaoui & Hammam Sousse.",
-                feat2_title: "Trilingual Guide",
-                feat2_desc: "Fluent French, English & German.",
-                feat3_title: "Small Groups",
-                feat3_desc: "Private or small-group experiences.",
-                feat4_title: "Pay on Arrival",
-                feat4_desc: "Free cancellation up to 24h before.",
-                gal_eyebrow: "Memories of Sousse",
-                gal_title: "Photo Gallery",
-                gal_subtitle: "Explore our best moments across olive groves, Kalaa Kebira forests, the local farm, and the flamingo lagoon. Click any photo to zoom.",
-                rev_eyebrow: "Testimonials",
-                rev_title: "What travelers say about us",
-                faq_eyebrow: "FAQ",
-                faq_title: "Good to know before you go",
-                cta_title: "Ready for your Sousse adventure?",
-                cta_subtitle: "Book your spot in 30 seconds and get instant confirmation on WhatsApp.",
-                cta_btn: "Book Now",
-                footer_desc: "Your trusted local guide in Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira, and Hergla.",
-                footer_links: "Navigation",
-                footer_contact: "Contact",
-                footer_rights: "All rights reserved.",
-                modal_title: "Book your excursion",
-                modal_subtitle: "Pay on the day • Free cancellation 24h before",
-                label_activity: "Excursion *",
-                label_date: "Preferred Date *",
-                label_slot: "Time Slot *",
-                slot_morning: "Morning (09:00 AM)",
-                slot_afternoon: "Afternoon (02:00 PM)",
-                slot_sunset: "Sunset (05:00 PM)",
-                label_adults: "Adults (12+ yrs)",
-                label_children: "Children (-50%)",
-                label_total: "Estimated Total:",
-                label_name: "Full Name *",
-                label_hotel: "Hotel in Sousse / Port El Kantaoui *",
-                btn_generate_wa: "Generate WhatsApp Message",
-                confirm_title: "Message Ready!",
-                confirm_desc: "Review your summary below and click the button to send it directly to your guide on WhatsApp.",
-                btn_send_wa: "Send on WhatsApp",
-                btn_edit: "Edit",
-                wa_greeting: "Hello Sousse Horizon Excursions! 👋\nI would like to book an excursion:",
-                wa_excursion: "Excursion",
-                wa_date: "Date",
-                wa_slot: "Time slot",
-                wa_guests: "Guests",
-                wa_adults: "adult(s)",
-                wa_children: "child(ren)",
-                wa_total: "Estimated total",
-                wa_name: "Name",
-                wa_hotel: "Hotel (pickup)"
+                btn_book: "Book",
+                from_price: "From",
+                gallery_title: "Photo Gallery",
+                gallery_subtitle: "Snapshots from our trips around Sousse, El Jem and Sidi Bou Said.",
+                reviews_title: "Traveler Reviews",
+                faq_title: "Frequently Asked Questions",
+                book_title: "Book your excursion",
+                book_subtitle: "Fill out the form and send your request directly on WhatsApp.",
+                form_name: "Full name",
+                form_hotel: "Hotel / Address in Sousse",
+                form_activity: "Selected excursion",
+                form_date: "Preferred date",
+                form_guests: "Number of guests / quads",
+                form_total: "Estimated from:",
+                form_submit: "Send on WhatsApp"
             },
             de: {
-                nav_home: "Startseite",
                 nav_excursions: "Ausflüge",
-                nav_guide: "Ihr Guide",
                 nav_gallery: "Galerie",
                 nav_reviews: "Bewertungen",
-                nav_faq: "Infos & FAQ",
-                btn_book: "Buchen",
-                btn_book_now: "Ausflug buchen",
-                hero_badge: "Zertifizierter Guide • Ausschließlich in Sousse & Port El Kantaoui",
-                hero_title: 'Erleben Sie Sousse <span class="text-sand italic">anders</span>: Meer, Wälder & Tradition.',
-                hero_subtitle: "Quad-Abenteuer durch Olivenhaine und den Wald von Kalaa Kebira, Kamelreiten mit Bauernhofbesuch, Ausritte bei Sonnenuntergang und private Medina-Touren.",
+                nav_faq: "FAQ",
+                nav_book: "Buchen",
+                hero_badge: "Zertifizierter lokaler Guide • Sousse & Port El Kantaoui",
+                hero_title: "Erleben Sie authentische Abenteuer in Sousse und Tunesien",
+                hero_subtitle: "Quad, Katamaran, Reiten, Kamel, El Jem, Karthago & Sidi Bou Said. Kleine Gruppen und schnelle WhatsApp-Buchung.",
                 hero_cta_explore: "Ausflüge entdecken",
-                hero_cta_whatsapp: "WhatsApp-Buchung",
-                stat_exp: "Jahre Erfahrung",
-                stat_rating: "Bewertung",
-                stat_pickup: "Hoteltransfer inkl.",
-                cat_eyebrow: "Aktivitätenkatalog",
-                cat_title: "Unsere Ausflüge in Sousse",
-                cat_subtitle: "Alle Ausflüge beinhalten die Hin- und Rückfahrt ab Ihrem Hotel in Sousse, Port El Kantaoui oder Hammam Sousse.",
+                hero_cta_book: "Über WhatsApp buchen",
+                excursions_title: "Unsere Ausflüge & Touren",
+                excursions_subtitle: "Wählen Sie Ihr Abenteuer und buchen Sie in wenigen Sekunden.",
                 filter_all: "Alle",
                 filter_quad: "Quad & Abenteuer",
-                filter_nature: "Natur & Tiere",
+                filter_nature: "Natur & Meer",
                 filter_tradition: "Tradition",
                 filter_culture: "Kultur & Touren",
-                card_from: "Ab",
-                card_per_person: "/ Pers.",
-                guide_badge: "Lokal & Zertifiziert",
-                guide_eyebrow: "Ihr lokaler Guide",
-                guide_title: "Echte tunesische Gastfreundschaft",
-                guide_text: "In Sousse geboren und aufgewachsen, teile ich seit über 8 Jahren meine Leidenschaft für meine Heimat. Fernab vom Massentourismus zeige ich Ihnen familiäre Olivenhaine in Kalaa Kebira, geheime Waldwege, die Küste von Hergla und die verborgenen Schätze der Medina von Sousse.",
-                feat1_title: "Abholung inklusive",
-                feat1_desc: "Sousse, Port El Kantaoui & Hammam Sousse.",
-                feat2_title: "Dreisprachiger Guide",
-                feat2_desc: "Fließend Deutsch, Französisch & Englisch.",
-                feat3_title: "Kleine Gruppen",
-                feat3_desc: "Private Touren oder kleine Runden.",
-                feat4_title: "Zahlung vor Ort",
-                feat4_desc: "Kostenlose Stornierung bis 24h vorher.",
-                gal_eyebrow: "Eindrücke aus Sousse",
-                gal_title: "Fotogalerie",
-                gal_subtitle: "Entdecken Sie unsere schönsten Momente zwischen Olivenhainen, den Wäldern von Kalaa Kebira, dem Bauernhof und der Flamingolagune.",
-                rev_eyebrow: "Bewertungen",
-                rev_title: "Das sagen unsere Reisenden",
-                faq_eyebrow: "Häufige Fragen",
-                faq_title: "Gut zu wissen vor dem Start",
-                cta_title: "Bereit für Ihr Abenteuer in Sousse?",
-                cta_subtitle: "Buchen Sie Ihren Termin in 30 Sekunden und erhalten Sie eine direkte Bestätigung per WhatsApp.",
-                cta_btn: "Jetzt buchen",
-                footer_desc: "Ihr vertrauenswürdiger lokaler Guide in Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira und Hergla.",
-                footer_links: "Navigation",
-                footer_contact: "Kontakt",
-                footer_rights: "Alle Rechte vorbehalten.",
-                modal_title: "Ihren Ausflug buchen",
-                modal_subtitle: "Zahlung vor Ort • Kostenlose Stornierung 24h vorher",
-                label_activity: "Ausflug *",
-                label_date: "Wunschdatum *",
-                label_slot: "Uhrzeit *",
-                slot_morning: "Vormittag (09:00 Uhr)",
-                slot_afternoon: "Nachmittag (14:00 Uhr)",
-                slot_sunset: "Sonnenuntergang (17:00 Uhr)",
-                label_adults: "Erwachsene (12+ J.)",
-                label_children: "Kinder (-50%)",
-                label_total: "Geschätzter Gesamtpreis:",
-                label_name: "Vollständiger Name *",
-                label_hotel: "Hotel in Sousse / Port El Kantaoui *",
-                btn_generate_wa: "WhatsApp-Nachricht erstellen",
-                confirm_title: "Nachricht bereit!",
-                confirm_desc: "Prüfen Sie die Zusammenfassung unten und klicken Sie auf den Button, um sie direkt an Ihren Guide auf WhatsApp zu senden.",
-                btn_send_wa: "Auf WhatsApp senden",
-                btn_edit: "Bearbeiten",
-                wa_greeting: "Hallo Sousse Horizon Excursions! 👋\nIch möchte gerne einen Ausflug buchen:",
-                wa_excursion: "Ausflug",
-                wa_date: "Datum",
-                wa_slot: "Uhrzeit",
-                wa_guests: "Teilnehmer",
-                wa_adults: "Erwachsene",
-                wa_children: "Kind(er)",
-                wa_total: "Geschätzter Preis",
-                wa_name: "Name",
-                wa_hotel: "Hotel (Abholung)"
+                btn_book: "Buchen",
+                from_price: "Ab",
+                gallery_title: "Fotogalerie",
+                gallery_subtitle: "Eindrücke unserer Touren rund um Sousse, El Jem und Sidi Bou Said.",
+                reviews_title: "Kundenbewertungen",
+                faq_title: "Häufig gestellte Fragen",
+                book_title: "Ihren Ausflug buchen",
+                book_subtitle: "Füllen Sie das Formular aus und senden Sie Ihre Anfrage direkt per WhatsApp.",
+                form_name: "Vollständiger Name",
+                form_hotel: "Hotel / Adresse in Sousse",
+                form_activity: "Gewählter Ausflug",
+                form_date: "Wunschdatum",
+                form_guests: "Anzahl Personen / Quads",
+                form_total: "Geschätzt ab:",
+                form_submit: "Auf WhatsApp senden"
             },
             pl: {
-                nav_home: "Strona główna",
                 nav_excursions: "Wycieczki",
-                nav_guide: "Twój przewodnik",
                 nav_gallery: "Galeria",
                 nav_reviews: "Opinie",
-                nav_faq: "Info & FAQ",
-                btn_book: "Rezerwuj",
-                btn_book_now: "Zarezerwuj wycieczkę",
-                hero_badge: "Certyfikowany lokalny przewodnik • Sousse & Port El Kantaoui",
-                hero_title: 'Odkryj Sousse <span class="text-sand italic">inaczej</span>: morze, lasy i tradycja.',
-                hero_subtitle: "Wyprawy quadami przez gaje oliwne i las Kalaa Kebira, przejażdżki na wielbłądach z wizytą w lokalnej farmie, jazda konna o zachodzie słońca i prywatne zwiedzanie Medyny.",
+                nav_faq: "FAQ",
+                nav_book: "Rezerwuj",
+                hero_badge: "Certyfikowany lokalny przewodnik • Sousse i Port El Kantaoui",
+                hero_title: "Przeżyj autentyczne przygody w Sousse i Tunezji",
+                hero_subtitle: "Quad, katamaran, jazda konna, wielbłąd, El Jem, Kartagina i Sidi Bou Said. Małe grupy i szybka rezerwacja przez WhatsApp.",
                 hero_cta_explore: "Zobacz wycieczki",
-                hero_cta_whatsapp: "Rezerwacja WhatsApp",
-                stat_exp: "Lat doświadczenia",
-                stat_rating: "Ocena podróżnych",
-                stat_pickup: "Transfer z hotelu w cenie",
-                cat_eyebrow: "Katalog aktywności",
-                cat_title: "Nasze wycieczki w Sousse",
-                cat_subtitle: "Wszystkie wycieczki obejmują odbiór i powrót do Twojego hotelu w Sousse, Port El Kantaoui lub Hammam Sousse.",
+                hero_cta_book: "Rezerwuj przez WhatsApp",
+                excursions_title: "Nasze Wycieczki i Trasy",
+                excursions_subtitle: "Wybierz swoją przygodę i zarezerwuj bezpośrednio w kilka sekund.",
                 filter_all: "Wszystkie",
-                filter_quad: "Quady & Przygoda",
-                filter_nature: "Natura & Zwierzęta",
+                filter_quad: "Quad i Przygoda",
+                filter_nature: "Natura i Morze",
                 filter_tradition: "Tradycja",
-                filter_culture: "Kultura & Wycieczki",
-                card_from: "Od",
-                card_per_person: "/ os.",
-                guide_badge: "Lokalny & Certyfikowany",
-                guide_eyebrow: "Twój lokalny przewodnik",
-                guide_title: "Prawdziwa tunezyjska gościnność",
-                guide_text: "Urodziłem się i wychowałem w Sousse, a od ponad 8 lat dzielę się pasją do mojego regionu. Z dala od zatłoczonych autobusów zabieram Cię do rodzinnych gajów oliwnych w Kalaa Kebira, leśnych ścieżek, na wybrzeże Hergla oraz do ukrytych zakątków Medyny w Sousse.",
-                feat1_title: "Odbiór w cenie",
-                feat1_desc: "Sousse, Port El Kantaoui & Hammam Sousse.",
-                feat2_title: "Wielojęzyczny przewodnik",
-                feat2_desc: "Płynny francuski, angielski i niemiecki.",
-                feat3_title: "Małe grupy",
-                feat3_desc: "Wycieczki prywatne lub w kameralnym gronie.",
-                feat4_title: "Płatność na miejscu",
-                feat4_desc: "Bezpłatne anulowanie do 24h przed.",
-                gal_eyebrow: "Wspomnienia z Sousse",
-                gal_title: "Galeria zdjęć",
-                gal_subtitle: "Zobacz nasze najpiękniejsze chwile wśród gajów oliwnych, lasów Kalaa Kebira, lokalnej farmy i laguny z flamingami. Kliknij zdjęcie, aby je powiększyć.",
-                rev_eyebrow: "Opinie",
-                rev_title: "Odkryli Sousse razem z nami",
-                faq_eyebrow: "Częste pytania",
-                faq_title: "Warto wiedzieć przed wyjazdem",
-                cta_title: "Gotowy na przygodę w Sousse?",
-                cta_subtitle: "Zarezerwuj termin w 30 sekund i otrzymaj bezpośrednie potwierdzenie na WhatsApp.",
-                cta_btn: "Zarezerwuj teraz",
-                footer_desc: "Twój zaufany lokalny przewodnik w Sousse, Port El Kantaoui, Hammam Sousse, Kalaa Kebira i Hergla.",
-                footer_links: "Nawigacja",
-                footer_contact: "Kontakt",
-                footer_rights: "Wszelkie prawa zastrzeżone.",
-                modal_title: "Zarezerwuj wycieczkę",
-                modal_subtitle: "Płatność na miejscu • Bezpłatne anulowanie 24h przed",
-                label_activity: "Wycieczka *",
-                label_date: "Preferowana data *",
-                label_slot: "Pora dnia *",
-                slot_morning: "Rano (09:00)",
-                slot_afternoon: "Popołudnie (14:00)",
-                slot_sunset: "Zachód słońca (17:00)",
-                label_adults: "Dorośli (12+ lat)",
-                label_children: "Dzieci (-50%)",
-                label_total: "Szacowany koszt:",
-                label_name: "Imię i nazwisko *",
-                label_hotel: "Hotel w Sousse / Port El Kantaoui *",
-                btn_generate_wa: "Utwórz wiadomość WhatsApp",
-                confirm_title: "Wiadomość gotowa!",
-                confirm_desc: "Sprawdź podsumowanie poniżej i kliknij przycisk, aby wysłać je do przewodnika na WhatsApp.",
-                btn_send_wa: "Wyślij na WhatsApp",
-                btn_edit: "Edytuj",
-                wa_greeting: "Dzień dobry Sousse Horizon Excursions! 👋\nChciałbym zarezerwować wycieczkę:",
-                wa_excursion: "Wycieczka",
-                wa_date: "Data",
-                wa_slot: "Godzina",
-                wa_guests: "Uczestnicy",
-                wa_adults: "dorosłych",
-                wa_children: "dzieci",
-                wa_total: "Szacowany koszt",
-                wa_name: "Imię i nazwisko",
-                wa_hotel: "Hotel (odbiór)"
+                filter_culture: "Kultura i Trasy",
+                btn_book: "Rezerwuj",
+                from_price: "Od",
+                gallery_title: "Galeria Zdjęć",
+                gallery_subtitle: "Zdjęcia z naszych wypraw w okolicach Sousse, El Jem i Sidi Bou Said.",
+                reviews_title: "Opinie podróżników",
+                faq_title: "Najczęściej zadawane pytania",
+                book_title: "Zarezerwuj wycieczkę",
+                book_subtitle: "Wypełnij formularz i wyślij zapytanie bezpośrednio przez WhatsApp.",
+                form_name: "Imię i nazwisko",
+                form_hotel: "Hotel / Adres w Sousse",
+                form_activity: "Wybrana wycieczka",
+                form_date: "Preferowana data",
+                form_guests: "Liczba osób / quadów",
+                form_total: "Szacunkowo od:",
+                form_submit: "Wyślij na WhatsApp"
             }
         };
 
-        // Catalogue des excursions (images à la racine du dépôt GitHub)
         const excursions = [
             {
-                id: 'quad-coast',
+                id: 'quad-cote',
                 category: 'quad',
-                priceEur: 45,
+                priceEur: 15,
+                base: 'image19',
                 image: 'image19.avif',
-                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+Oliveraies+Sousse',
+                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+Sousse',
                 fr: {
-                    title: "Excursion en Quad (Oliveraies & Vue Mer)",
+                    title: "Quad Côte & Oliveraies (1h30 : Single 15€ / Double 25€)",
                     location: "Sousse & Port El Kantaoui",
-                    duration: "2h à 3h",
+                    duration: "1h30",
                     badge: "Populaire",
-                    desc: "Parcourez les pistes entre les oliveraies autour de Port El Kantaoui et Sousse avec des vues panoramiques superbes sur la Méditerranée.",
-                    included: ["Quad 300cc", "Casque & lunettes", "Transfert hôtel"]
+                    desc: "Parcourez les pistes côtières et les oliveraies autour de Port El Kantaoui. Sensations garanties ! Single : 15 € • Double : 25 €.",
+                    included: ["Single 15€ / Double 25€", "Casques fournis", "Guide local"]
                 },
                 en: {
-                    title: "Quad Excursion (Olive Groves & Sea View)",
+                    title: "Coast & Olive Groves Quad (1h30: Single €15 / Double €25)",
                     location: "Sousse & Port El Kantaoui",
-                    duration: "2h to 3h",
+                    duration: "1h30",
                     badge: "Popular",
-                    desc: "Ride along scenic tracks through ancient olive groves near Port El Kantaoui and Sousse with sweeping Mediterranean views.",
-                    included: ["300cc Quad", "Helmet & goggles", "Hotel pickup"]
+                    desc: "Ride along coastal tracks and olive groves around Port El Kantaoui. Single: €15 • Double: €25.",
+                    included: ["Single €15 / Double €25", "Helmets included", "Local guide"]
                 },
                 de: {
-                    title: "Quad-Ausflug (Olivenhaine & Meerblick)",
+                    title: "Quad Küste & Olivenhaine (1,5 Std.: Single 15€ / Double 25€)",
                     location: "Sousse & Port El Kantaoui",
-                    duration: "2–3 Std.",
+                    duration: "1,5 Std.",
                     badge: "Beliebt",
-                    desc: "Fahren Sie durch Olivenhaine rund um Port El Kantaoui und Sousse mit traumhaftem Panoramablick auf das Mittelmeer.",
-                    included: ["300ccm Quad", "Helm & Brille", "Hoteltransfer"]
+                    desc: "Fahren Sie über Küstenpfade und Olivenhaine rund um Port El Kantaoui. Single: 15 € • Double: 25 €.",
+                    included: ["Single 15€ / Double 25€", "Helme inklusive", "Lokaler Guide"]
                 },
                 pl: {
-                    title: "Wyprawa quadem (Gaje oliwne i widok na morze)",
-                    location: "Sousse & Port El Kantaoui",
-                    duration: "2–3 godz.",
+                    title: "Quad Wybrzeże i Gaje Oliwne (1,5 godz.: Single 15€ / Double 25€)",
+                    location: "Sousse i Port El Kantaoui",
+                    duration: "1,5 godz.",
                     badge: "Popularne",
-                    desc: "Przejedź trasami wśród gajów oliwnych wokół Port El Kantaoui i Sousse z panoramicznym widokiem na Morze Śródziemne.",
-                    included: ["Quad 300cc", "Kask i gogle", "Transfer z hotelu"]
+                    desc: "Przejażdżka nadmorskimi trasami i wśród gajów oliwnych wokół Port El Kantaoui. Single: 15 € • Double: 25 €.",
+                    included: ["Single 15€ / Double 25€", "Kaski w cenie", "Lokalny przewodnik"]
                 }
             },
             {
-                id: 'quad-forest',
+                id: 'quad-foret',
                 category: 'quad',
-                priceEur: 50,
+                priceEur: 15,
+                base: 'image12',
                 image: 'image12.avif',
-                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Quad+Foret+Sousse',
+                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Quad+Foret',
                 fr: {
-                    title: "Balade en Quad en Forêt",
-                    location: "Forêt de Kalaa Kebira (Sousse)",
-                    duration: "2h30",
+                    title: "Balade en Quad en Forêt (1h30 : Single 15€ / Double 25€)",
+                    location: "Forêt de Kalaa Kebira",
+                    duration: "1h30",
                     badge: "Aventure",
-                    desc: "Échappez-vous dans les sentiers sauvages et boisés de Kalaa Kebira, à 15 min de Sousse. Air pur, pistes de terre et pause thé à la menthe.",
-                    included: ["Quad automatique", "Guide local", "Thé à la menthe"]
+                    desc: "Pistes naturelles en pleine forêt, parfait pour les amateurs de nature et de tout-terrain. Single : 15 € • Double : 25 €.",
+                    included: ["Single 15€ / Double 25€", "Encadrement", "Pause photo"]
                 },
                 en: {
-                    title: "Forest Quad Bike Adventure",
-                    location: "Kalaa Kebira Forest (Sousse)",
-                    duration: "2h30",
+                    title: "Forest Quad Ride (1h30: Single €15 / Double €25)",
+                    location: "Kalaa Kebira Forest",
+                    duration: "1h30",
                     badge: "Adventure",
-                    desc: "Escape into the wild woodland trails of Kalaa Kebira, just 15 min from Sousse. Fresh pine air, dirt tracks, and a mint tea break.",
-                    included: ["Automatic quad", "Local guide", "Mint tea break"]
+                    desc: "Natural forest trails, perfect for nature and off-road lovers. Single: €15 • Double: €25.",
+                    included: ["Single €15 / Double €25", "Guided tour", "Photo stop"]
                 },
                 de: {
-                    title: "Quad-Tour durch den Wald",
-                    location: "Wald von Kalaa Kebira (Sousse)",
-                    duration: "2,5 Std.",
+                    title: "Quad-Tour im Wald (1,5 Std.: Single 15€ / Double 25€)",
+                    location: "Wald von Kalaa Kebira",
+                    duration: "1,5 Std.",
                     badge: "Abenteuer",
-                    desc: "Entdecken Sie wilde Waldwege in Kalaa Kebira, nur 15 Min. von Sousse entfernt. Natur pur, Schotterpisten und eine Minztee-Pause.",
-                    included: ["Automatik-Quad", "Lokaler Guide", "Minztee-Pause"]
+                    desc: "Natürliche Waldpfade, ideal für Natur- und Offroad-Liebhaber. Single: 15 € • Double: 25 €.",
+                    included: ["Single 15€ / Double 25€", "Begleitung", "Fotostopp"]
                 },
                 pl: {
-                    title: "Jazda quadem po lesie",
-                    location: "Las Kalaa Kebira (Sousse)",
-                    duration: "2,5 godz.",
+                    title: "Jazda quadem po lesie (1,5 godz.: Single 15€ / Double 25€)",
+                    location: "Las Kalaa Kebira",
+                    duration: "1,5 godz.",
                     badge: "Przygoda",
-                    desc: "Odkryj dzikie leśne ścieżki Kalaa Kebira, zaledwie 15 min od Sousse. Świeże powietrze, szutrowe trasy i przerwa na herbatę miętową.",
-                    included: ["Automatyczny quad", "Lokalny przewodnik", "Herbata miętowa"]
+                    desc: "Naturalne leśne szlaki, idealne dla miłośników natury i off-roadu. Single: 15 € • Double: 25 €.",
+                    included: ["Single 15€ / Double 25€", "Opieka przewodnika", "Postój na zdjęcia"]
                 }
             },
             {
-                id: 'camel-carriage-lagoon',
+                id: 'catamaran',
                 category: 'nature',
-                priceEur: 42,
-                image: 'image14.avif',
-                fallback: 'https://placehold.co/800x500/E0C9B2/094A75?text=Chameau+%26+Caleche',
+                priceEur: 15,
+                base: 'catamaran',
+                image: 'catamaran.jpg',
+                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Catamaran+Sousse',
                 fr: {
-                    title: "Chameau & Calèche à la Lagune",
-                    location: "Lagune de Sousse / Hergla",
-                    duration: "2h30 à 3h",
-                    badge: "Famille",
-                    desc: "Une sortie paisible combinant balade à dos de dromadaire et promenade en calèche traditionnelle le long de la lagune.",
-                    included: ["Dromadaire & calèche", "Arrêt photo", "Transfert hôtel"]
+                    title: "Excursion en Catamaran (1h : 15€ / 2h : 25€)",
+                    location: "Port El Kantaoui • Sousse",
+                    duration: "1h ou 2h",
+                    badge: "Nouveau",
+                    desc: "Naviguez au large de Sousse à bord d'un catamaran convivial. Musique, vue sur la côte et chance d'apercevoir les dauphins ! 1h : 15 € • 2h : 25 €.",
+                    included: ["1h : 15€ / 2h : 25€", "Ambiance musicale", "Vue sur la côte"]
                 },
                 en: {
-                    title: "Camel Ride & Carriage by the Lagoon",
-                    location: "Sousse Lagoon / Hergla",
-                    duration: "2h30 to 3h",
-                    badge: "Family",
-                    desc: "A relaxing outing combining a gentle camel ride and a traditional horse-drawn carriage ride along the peaceful lagoon.",
-                    included: ["Camel & carriage", "Photo stops", "Hotel pickup"]
+                    title: "Catamaran Boat Trip (1h: €15 / 2h: €25)",
+                    location: "Port El Kantaoui • Sousse",
+                    duration: "1h or 2h",
+                    badge: "New",
+                    desc: "Sail along the coast of Sousse aboard a friendly catamaran. Music, stunning sea views, and a chance to spot dolphins! 1h: €15 • 2h: €25.",
+                    included: ["1h: €15 / 2h: €25", "Onboard music", "Coastal views"]
                 },
                 de: {
-                    title: "Kamelritt & Kutschfahrt an der Lagune",
-                    location: "Lagune von Sousse / Hergla",
-                    duration: "2,5–3 Std.",
-                    badge: "Familie",
-                    desc: "Ein entspannter Ausflug mit Kamelritt und traditioneller Pferdekutschfahrt entlang der ruhigen Lagune.",
-                    included: ["Kamel & Kutsche", "Fotostopps", "Hoteltransfer"]
+                    title: "Katamaran-Ausflug (1 Std.: 15€ / 2 Std.: 25€)",
+                    location: "Port El Kantaoui • Sousse",
+                    duration: "1 oder 2 Std.",
+                    badge: "Neu",
+                    desc: "Segeln Sie entlang der Küste von Sousse an Bord eines Katamarans. Musik an Bord und mit etwas Glück Delfine! 1 Std.: 15 € • 2 Std.: 25 €.",
+                    included: ["1 Std.: 15€ / 2 Std.: 25€", "Musik an Bord", "Küstenblick"]
                 },
                 pl: {
-                    title: "Wielbłąd i bryczka nad laguną",
-                    location: "Laguna w Sousse / Hergla",
-                    duration: "2,5–3 godz.",
-                    badge: "Dla rodzin",
-                    desc: "Spokojna wycieczka łącząca przejażdżkę na wielbłądzie z tradycyjną przejażdżką bryczką wzdłuż malowniczej laguny.",
-                    included: ["Wielbłąd i bryczka", "Przerwa na zdjęcia", "Transfer z hotelu"]
+                    title: "Rejs katamaranem (1 godz.: 15€ / 2 godz.: 25€)",
+                    location: "Port El Kantaoui • Sousse",
+                    duration: "1 lub 2 godz.",
+                    badge: "Nowość",
+                    desc: "Wypłyń w rejs wzdłuż wybrzeża Sousse na pokładzie katamaranu. Muzyka, piękne widoki i szansa na zobaczenie delfinów! 1 godz.: 15 € • 2 godz.: 25 €.",
+                    included: ["1 godz.: 15€ / 2 godz.: 25€", "Muzyka na pokładzie", "Widoki na wybrzeże"]
                 }
             },
             {
-                id: 'farm-ostriches',
+                id: 'cheval-plage-foret',
+                category: 'nature',
+                priceEur: 15,
+                base: 'image14',
+                image: 'image14.avif',
+                fallback: 'https://placehold.co/800x500/0A2540/FFFFFF?text=Equitation+Sousse',
+                fr: {
+                    title: "Équitation à cheval (Forêt : 15€ / Plage : 20€)",
+                    location: "Plage & Forêt de Sousse",
+                    duration: "1h à 1h30",
+                    badge: "Nature",
+                    desc: "Balade à cheval encadrée, adaptée aux débutants comme aux cavaliers confirmés. En forêt : 15 € • Sur la plage : 20 €.",
+                    included: ["Forêt 15€ / Plage 20€", "Accompagnateur", "Tous niveaux"]
+                },
+                en: {
+                    title: "Horse Riding (Forest: €15 / Beach: €20)",
+                    location: "Sousse Beach & Forest",
+                    duration: "1h to 1h30",
+                    badge: "Nature",
+                    desc: "Guided horseback ride suitable for beginners and experienced riders. Forest: €15 • Beach: €20.",
+                    included: ["Forest €15 / Beach €20", "Guide included", "All levels"]
+                },
+                de: {
+                    title: "Reiten (Wald: 15€ / Strand: 20€)",
+                    location: "Strand & Wald von Sousse",
+                    duration: "1 bis 1,5 Std.",
+                    badge: "Natur",
+                    desc: "Geführter Ausritt für Anfänger und erfahrene Reiter. Wald: 15 € • Strand: 20 €.",
+                    included: ["Wald 15€ / Strand 20€", "Reitbegleitung", "Alle Niveaus"]
+                },
+                pl: {
+                    title: "Jazda konna (Las: 15€ / Plaża: 20€)",
+                    location: "Plaża i las w Sousse",
+                    duration: "1 do 1,5 godz.",
+                    badge: "Natura",
+                    desc: "Wycieczka konna z przewodnikiem dla początkujących i zaawansowanych. Las: 15 € • Plaża: 20 €.",
+                    included: ["Las 15€ / Plaża 20€", "Opieka instruktora", "Wszystkie poziomy"]
+                }
+            },
+            {
+                id: 'dromadaire-plage-foret',
                 category: 'tradition',
-                priceEur: 35,
+                priceEur: 15,
+                base: 'image4',
+                image: 'image4.avif',
+                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Dromadaire+Sousse',
+                fr: {
+                    title: "Dromadaire Plage ou Forêt (Forêt : 15€ / Plage : 20€)",
+                    location: "Plage, Lagune & Forêt",
+                    duration: "1h à 1h30",
+                    badge: "Tradition",
+                    desc: "Une expérience tunisienne inoubliable à dos de dromadaire, avec pause photo. En forêt : 15 € • Sur la plage : 20 €.",
+                    included: ["Forêt 15€ / Plage 20€", "Photos souvenirs", "Guide local"]
+                },
+                en: {
+                    title: "Camel Ride Beach or Forest (Forest: €15 / Beach: €20)",
+                    location: "Beach, Lagoon & Forest",
+                    duration: "1h to 1h30",
+                    badge: "Tradition",
+                    desc: "An unforgettable Tunisian camel ride experience with photo stops. Forest: €15 • Beach: €20.",
+                    included: ["Forest €15 / Beach €20", "Photo stops", "Local guide"]
+                },
+                de: {
+                    title: "Kamelritt Strand oder Wald (Wald: 15€ / Strand: 20€)",
+                    location: "Strand, Lagune & Wald",
+                    duration: "1 bis 1,5 Std.",
+                    badge: "Tradition",
+                    desc: "Ein unvergessliches tunesisches Erlebnis auf dem Kamel mit Fotostopps. Wald: 15 € • Strand: 20 €.",
+                    included: ["Wald 15€ / Strand 20€", "Erinnerungsfotos", "Lokaler Guide"]
+                },
+                pl: {
+                    title: "Przejażdżka na wielbłądzie (Las: 15€ / Plaża: 20€)",
+                    location: "Plaża, laguna i las",
+                    duration: "1 do 1,5 godz.",
+                    badge: "Tradycja",
+                    desc: "Niezapomniana tunezyjska przygoda na wielbłądzie z postojami na zdjęcia. Las: 15 € • Plaża: 20 €.",
+                    included: ["Las 15€ / Plaża 20€", "Zdjęcia pamiątkowe", "Lokalny przewodnik"]
+                }
+            },
+            {
+                id: 'ferme-autruches',
+                category: 'nature',
+                priceEur: 20,
+                base: 'image2',
                 image: 'image2.avif',
-                fallback: 'https://placehold.co/800x500/094A75/FFFFFF?text=Ferme+Locale+Sousse',
+                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Ferme+Locale',
                 fr: {
                     title: "Visite d'une Ferme Locale & Autruches",
                     location: "Campagne de Sousse",
-                    duration: "2h30",
-                    badge: "Authentique",
-                    desc: "Découvrez une ferme traditionnelle : rencontre avec les autruches, dégustation d'huile d'olive fraîche, pain tabouna chaud et thé à la menthe.",
-                    included: ["Visite guidée", "Dégustation terroir", "Transfert hôtel"]
+                    duration: "2h",
+                    badge: "Famille",
+                    desc: "Découvrez la vie rurale tunisienne, approchez les autruches et les animaux de la ferme. Idéal en famille.",
+                    included: ["Entrée incluse", "Dégustation thé/pain", "Idéal enfants"]
                 },
                 en: {
-                    title: "Local Farm Visit & Ostriches",
+                    title: "Local Farm & Ostriches Visit",
                     location: "Sousse Countryside",
-                    duration: "2h30",
-                    badge: "Authentic",
-                    desc: "Visit a traditional local farm: meet the ostriches and enjoy fresh olive oil tasting, warm tabouna bread, and mint tea.",
-                    included: ["Guided visit", "Local tasting", "Hotel pickup"]
+                    duration: "2h",
+                    badge: "Family",
+                    desc: "Discover Tunisian rural life and get close to ostriches and farm animals. Great for families.",
+                    included: ["Entry included", "Tea & bread tasting", "Family friendly"]
                 },
                 de: {
-                    title: "Bauernhofbesuch & Strauße",
+                    title: "Besuch einer lokalen Farm & Strauße",
                     location: "Umland von Sousse",
-                    duration: "2,5 Std.",
-                    badge: "Authentisch",
-                    desc: "Besuchen Sie einen traditionellen Bauernhof: Strauße aus nächster Nähe, Olivenölverkostung, warmes Tabouna-Brot und Minztee.",
-                    included: ["Führung", "Verkostung", "Hoteltransfer"]
+                    duration: "2 Std.",
+                    badge: "Familie",
+                    desc: "Entdecken Sie das tunesische Landleben und begegnen Sie Straußen und Bauernhoftieren.",
+                    included: ["Eintritt inklusive", "Tee & Brot", "Familienfreundlich"]
                 },
                 pl: {
                     title: "Wizyta na lokalnej farmie i strusie",
                     location: "Okolice Sousse",
-                    duration: "2,5 godz.",
-                    badge: "Autentyczne",
-                    desc: "Odwiedź tradycyjną farmę: spotkanie ze strusiami, degustacja świeżej oliwy z oliwek, ciepłego chleba tabouna i herbaty miętowej.",
-                    included: ["Zwiedzanie z przewodnikiem", "Degustacja", "Transfer z hotelu"]
+                    duration: "2 godz.",
+                    badge: "Rodzinne",
+                    desc: "Odkryj tunezyjską wieś, zobacz strusie i zwierzęta gospodarskie. Idealne dla rodzin.",
+                    included: ["Wstęp w cenie", "Herbata i chleb", "Dla dzieci"]
                 }
             },
             {
-                id: 'quad-flamingos',
-                category: 'quad',
-                priceEur: 55,
+                id: 'combo-flamants',
+                category: 'nature',
+                priceEur: 30,
+                base: 'image9',
                 image: 'image9.avif',
-                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Quad+%26+Flamants+Roses',
+                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Flamants+Roses',
                 fr: {
                     title: "Combo Quad, Flamants Roses & Lagune",
-                    location: "Lagune de Sousse / Hergla",
-                    duration: "3h",
+                    location: "Lagune de Sousse",
+                    duration: "2h30",
                     badge: "Best-seller",
-                    desc: "Pilotez votre quad jusqu'à la lagune sauvage pour une pause photo inoubliable face aux flamants roses et aux paysages préservés.",
-                    included: ["Quad 300cc", "Pause flamants roses", "Transfert hôtel"]
+                    desc: "Combinez l'adrénaline du quad avec l'observation des flamants roses au bord de la lagune.",
+                    included: ["Quad + Lagune", "Guide local", "Photos"]
                 },
                 en: {
                     title: "Quad, Flamingos & Lagoon Combo",
-                    location: "Sousse Lagoon / Hergla",
-                    duration: "3h",
+                    location: "Sousse Lagoon",
+                    duration: "2h30",
                     badge: "Best-seller",
-                    desc: "Ride your quad all the way to the wild lagoon for an unforgettable photo stop overlooking pink flamingos and serene waters.",
-                    included: ["300cc Quad", "Flamingo stop", "Hotel pickup"]
+                    desc: "Combine the thrill of quad biking with flamingo watching by the lagoon.",
+                    included: ["Quad + Lagoon", "Local guide", "Photos"]
                 },
                 de: {
                     title: "Kombi Quad, Flamingos & Lagune",
-                    location: "Lagune von Sousse / Hergla",
-                    duration: "3 Std.",
-                    badge: "Bestseller",
-                    desc: "Fahren Sie mit dem Quad zur wilden Lagune und genießen Sie einen unvergesslichen Fotostopp mit Blick auf die rosa Flamingos.",
-                    included: ["300ccm Quad", "Flamingo-Stopp", "Hoteltransfer"]
-                },
-                pl: {
-                    title: "Kombo: Quad, flamingi i laguna",
-                    location: "Laguna w Sousse / Hergla",
-                    duration: "3 godz.",
-                    badge: "Bestseller",
-                    desc: "Dojedź quadem nad dziką lagunę i zatrzymaj się na niezapomnianą sesję zdjęciową z różowymi flamingami w tle.",
-                    included: ["Quad 300cc", "Przerwa na flamingi", "Transfer z hotelu"]
-                }
-            },
-            {
-                id: 'camel-forest-tea',
-                category: 'nature',
-                priceEur: 38,
-                image: 'image4.avif',
-                fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Dromadaire+%26+The',
-                fr: {
-                    title: "Dromadaire en Forêt & Pause Thé",
-                    location: "Forêt de Kalaa Kebira (Sousse)",
-                    duration: "2h30",
-                    badge: "Détente",
-                    desc: "Balade à dos de dromadaire à l'ombre des pins suivie d'une pause thé à la menthe et pâtisseries locales dans une ambiance chaleureuse.",
-                    included: ["Balade dromadaire", "Thé & pâtisseries", "Transfert hôtel"]
-                },
-                en: {
-                    title: "Forest Camel Ride & Tea Break",
-                    location: "Kalaa Kebira Forest (Sousse)",
-                    duration: "2h30",
-                    badge: "Relax",
-                    desc: "Enjoy a peaceful camel ride under the shade of pine trees followed by traditional mint tea and Tunisian pastries.",
-                    included: ["Camel ride", "Tea & pastries", "Hotel pickup"]
-                },
-                de: {
-                    title: "Kamelritt im Wald & Teepause",
-                    location: "Wald von Kalaa Kebira (Sousse)",
+                    location: "Lagune von Sousse",
                     duration: "2,5 Std.",
-                    badge: "Entspannung",
-                    desc: "Genießen Sie einen ruhigen Kamelritt im Schatten der Pinien, gefolgt von traditionellem Minztee und tunesischem Gebäck.",
-                    included: ["Kamelritt", "Tee & Gebäck", "Hoteltransfer"]
+                    badge: "Bestseller",
+                    desc: "Kombinieren Sie Quad-Action mit Flamingo-Beobachtung an der Lagune.",
+                    included: ["Quad + Lagune", "Lokaler Guide", "Fotos"]
                 },
                 pl: {
-                    title: "Wielbłąd w lesie i przerwa na herbatę",
-                    location: "Las Kalaa Kebira (Sousse)",
+                    title: "Combo Quad, Flamingi i Laguna",
+                    location: "Laguna w Sousse",
                     duration: "2,5 godz.",
-                    badge: "Relaks",
-                    desc: "Przejażdżka na wielbłądzie w cieniu sosen, a następnie tradycyjna herbata miętowa i lokalne wypieki w przyjaznej atmosferze.",
-                    included: ["Przejażdżka na wielbłądzie", "Herbata i ciastka", "Transfer z hotelu"]
+                    badge: "Bestseller",
+                    desc: "Połącz adrenalinę jazdy quadem z obserwacją flamingów nad laguną.",
+                    included: ["Quad + Laguna", "Lokalny przewodnik", "Zdjęcia"]
                 }
             },
             {
                 id: 'el-jem',
                 category: 'culture',
-                priceEur: 65,
+                priceEur: 45,
+                base: 'image27',
                 image: 'image27.avif',
-                fallback: 'https://placehold.co/800x500/D96B43/FFFFFF?text=Amphitheatre+El+Jem',
+                fallback: 'https://placehold.co/800x500/0A2540/FFFFFF?text=El+Jem+Amphitheatre',
                 fr: {
-                    title: "Excursion à l'Amphithéâtre d'El Jem",
-                    location: "Départ de Sousse • El Jem",
-                    duration: "Demi-journée (4h30)",
-                    badge: "Incontournable",
-                    desc: "Découvrez l'un des plus grands amphithéâtres romains au monde, classé à l'UNESCO. Visite des arènes, des galeries souterraines et du musée archéologique.",
-                    included: ["Transport climatisé", "Guide local", "Transfert hôtel"]
+                    title: "Amphithéâtre d'El Jem (Patrimoine UNESCO)",
+                    location: "El Jem • Départ de Sousse",
+                    duration: "Demi-journée",
+                    badge: "UNESCO",
+                    desc: "Visitez l'un des plus grands amphithéâtres romains au monde, à moins d'une heure de Sousse.",
+                    included: ["Transfert A/R", "Temps libre visite", "Guide sur demande"]
                 },
                 en: {
-                    title: "El Jem Roman Amphitheatre Excursion",
-                    location: "From Sousse • El Jem",
-                    duration: "Half-day (4h30)",
-                    badge: "Must-See",
-                    desc: "Explore one of the largest and best-preserved Roman amphitheatres in the world, a UNESCO World Heritage site, including the underground galleries.",
-                    included: ["A/C Transport", "Local guide", "Hotel pickup"]
+                    title: "El Jem Amphitheatre (UNESCO Heritage)",
+                    location: "El Jem • From Sousse",
+                    duration: "Half day",
+                    badge: "UNESCO",
+                    desc: "Visit one of the largest Roman amphitheatres in the world, less than an hour from Sousse.",
+                    included: ["Round-trip transfer", "Free visit time", "Guide on request"]
                 },
                 de: {
-                    title: "Ausflug zum Amphitheater von El Jem",
-                    location: "Ab Sousse • El Jem",
-                    duration: "Halbtagestour (4,5 Std.)",
-                    badge: "Highlight",
-                    desc: "Entdecken Sie eines der größten römischen Amphitheater der Welt (UNESCO-Weltkulturerbe), inklusive der unterirdischen Galerien und des Museums.",
-                    included: ["Klimatisierter Transfer", "Lokaler Guide", "Hotelabholung"]
+                    title: "Amphitheater von El Jem (UNESCO)",
+                    location: "El Jem • Ab Sousse",
+                    duration: "Halbtag",
+                    badge: "UNESCO",
+                    desc: "Besuchen Sie eines der größten römischen Amphitheater der Welt, nur eine Stunde von Sousse entfernt.",
+                    included: ["Hin- & Rücktransfer", "Freie Besichtigung", "Guide auf Anfrage"]
                 },
                 pl: {
-                    title: "Wycieczka do amfiteatru w El Jem",
-                    location: "Wyjazd z Sousse • El Jem",
-                    duration: "Pół dnia (4,5 godz.)",
-                    badge: "Obowiązkowe",
-                    desc: "Odkryj jeden z największych rzymskich amfiteatrów na świecie, wpisany na listę UNESCO. Zwiedzanie areny, podziemnych galerii i muzeum.",
-                    included: ["Klimatyzowany transport", "Lokalny przewodnik", "Transfer z hotelu"]
+                    title: "Amfiteatr w El Jem (UNESCO)",
+                    location: "El Jem • Wyjazd z Sousse",
+                    duration: "Pół dnia",
+                    badge: "UNESCO",
+                    desc: "Odwiedź jeden z największych rzymskich amfiteatrów na świecie, niecałą godzinę drogi od Sousse.",
+                    included: ["Transfer w obie strony", "Czas wolny", "Przewodnik na życzenie"]
                 }
             },
             {
-                id: 'carthage-sidi-bou-said',
+                id: 'carthage-sbs',
                 category: 'culture',
-                priceEur: 89,
+                priceEur: 65,
+                base: 'image26',
                 image: 'image26.avif',
                 fallback: 'https://placehold.co/800x500/0E6BA8/FFFFFF?text=Carthage+%26+Sidi+Bou+Said',
                 fr: {
-                    title: "Circuit Carthage & Sidi Bou Saïd",
-                    location: "Départ de Sousse • Tunis",
+                    title: "Carthage & Sidi Bou Saïd",
+                    location: "Tunis • Départ de Sousse",
                     duration: "Journée complète",
-                    badge: "Best-seller",
-                    desc: "Une journée à travers 2 000 ans d'histoire : les ruines antiques de Carthage suivies de la magie des ruelles bleues et blanches de Sidi Bou Saïd face à la mer.",
-                    included: ["Transport privé A/R", "Temps libre Sidi Bou Saïd", "Transfert hôtel"]
+                    badge: "Incontournable",
+                    desc: "Découvrez les ruines antiques de Carthage et le village bleu et blanc de Sidi Bou Saïd.",
+                    included: ["Transfert hôtel A/R", "Arrêts photos", "Circuit complet"]
                 },
                 en: {
-                    title: "Carthage & Sidi Bou Saïd Full-Day Tour",
-                    location: "From Sousse • Tunis",
-                    duration: "Full Day",
-                    badge: "Best-seller",
-                    desc: "Travel through 2,000 years of history: explore the ancient ruins of Carthage and stroll the iconic blue-and-white streets of Sidi Bou Saïd overlooking the sea.",
-                    included: ["Private A/C transport", "Free time in Sidi Bou Saïd", "Hotel pickup"]
+                    title: "Carthage & Sidi Bou Said",
+                    location: "Tunis • From Sousse",
+                    duration: "Full day",
+                    badge: "Must-see",
+                    desc: "Discover the ancient ruins of Carthage and the blue-and-white village of Sidi Bou Said.",
+                    included: ["Hotel transfer", "Photo stops", "Full tour"]
                 },
                 de: {
-                    title: "Tagesausflug Karthago & Sidi Bou Saïd",
-                    location: "Ab Sousse • Tunis",
-                    duration: "Ganztagestour",
-                    badge: "Bestseller",
-                    desc: "Eine Reise durch 2.000 Jahre Geschichte: die antiken Ruinen von Karthago und die berühmten blau-weißen Gassen von Sidi Bou Saïd mit Meerblick.",
-                    included: ["Privater Transfer", "Freizeit in Sidi Bou Saïd", "Hotelabholung"]
+                    title: "Karthago & Sidi Bou Said",
+                    location: "Tunis • Ab Sousse",
+                    duration: "Ganzer Tag",
+                    badge: "Highlight",
+                    desc: "Entdecken Sie die antiken Ruinen von Karthago und das blau-weiße Dorf Sidi Bou Said.",
+                    included: ["Hoteltransfer", "Fotostopps", "Kompletttour"]
                 },
                 pl: {
-                    title: "Wycieczka Kartagina i Sidi Bou Saïd",
-                    location: "Wyjazd z Sousse • Tunis",
+                    title: "Kartagina i Sidi Bou Said",
+                    location: "Tunis • Wyjazd z Sousse",
                     duration: "Cały dzień",
-                    badge: "Bestseller",
-                    desc: "Dzień pełen historii: starożytne ruiny Kartaginy oraz malownicze niebiesko-białe uliczki Sidi Bou Saïd z widokiem na morze.",
-                    included: ["Prywatny transport", "Czas wolny w Sidi Bou Saïd", "Transfer z hotelu"]
+                    badge: "Hit",
+                    desc: "Odkryj starożytne ruiny Kartaginy oraz biało-niebieskie miasteczko Sidi Bou Said.",
+                    included: ["Transfer z hotelu", "Przystanki na zdjęcia", "Pełna trasa"]
                 }
             }
         ];
 
-        // Galerie photo interactive (images uploadées à la racine de GitHub)
         const galleryItems = [
-            { src: 'image19.avif', fr: "Quad : Oliveraies & Vue Mer", en: "Quad: Olive Groves & Sea View", de: "Quad: Olivenhaine & Meerblick", pl: "Quad: Gaje oliwne i widok na morze" },
-            { src: 'image12.avif', fr: "Balade en Quad en Forêt", en: "Forest Quad Adventure", de: "Quad-Tour durch den Wald", pl: "Jazda quadem po lesie" },
-            { src: 'image14.avif', fr: "Chameau & Calèche à la Lagune", en: "Camel & Carriage by the Lagoon", de: "Kamelritt & Kutschfahrt", pl: "Wielbłąd i bryczka nad laguną" },
-            { src: 'image2.avif', fr: "Ferme Locale & Autruches", en: "Local Farm & Ostriches", de: "Bauernhof & Strauße", pl: "Lokalna farma i strusie" },
-            { src: 'image9.avif', fr: "Quad, Flamants Roses & Lagune", en: "Quad, Flamingos & Lagoon", de: "Quad, Flamingos & Lagune", pl: "Quad, flamingi i laguna" },
-            { src: 'image4.avif', fr: "Dromadaire en Forêt & Pause Thé", en: "Forest Camel Ride & Tea Break", de: "Kamelritt im Wald & Teepause", pl: "Wielbłąd w lesie i herbata" },
-            { src: 'image27.avif', fr: "Amphithéâtre d'El Jem (1)", en: "El Jem Amphitheatre (1)", de: "Amphitheater von El Jem (1)", pl: "Amfiteatr w El Jem (1)" },
-            { src: 'image28.avif', fr: "Amphithéâtre d'El Jem (2)", en: "El Jem Amphitheatre (2)", de: "Amphitheater von El Jem (2)", pl: "Amfiteatr w El Jem (2)" },
-            { src: 'image29.avif', fr: "Amphithéâtre d'El Jem (3)", en: "El Jem Amphitheatre (3)", de: "Amphitheater von El Jem (3)", pl: "Amfiteatr w El Jem (3)" },
-            { src: 'image26.avif', fr: "Carthage & Sidi Bou Saïd (1)", en: "Carthage & Sidi Bou Saïd (1)", de: "Karthago & Sidi Bou Saïd (1)", pl: "Kartagina i Sidi Bou Saïd (1)" },
-            { src: 'image30.avif', fr: "Carthage & Sidi Bou Saïd (2)", en: "Carthage & Sidi Bou Saïd (2)", de: "Karthago & Sidi Bou Saïd (2)", pl: "Kartagina i Sidi Bou Saïd (2)" },
-            { src: 'image31.avif', fr: "Carthage & Sidi Bou Saïd (3)", en: "Carthage & Sidi Bou Saïd (3)", de: "Karthago & Sidi Bou Saïd (3)", pl: "Kartagina i Sidi Bou Saïd (3)" },
-            { src: 'image32.avif', fr: "Carthage & Sidi Bou Saïd (4)", en: "Carthage & Sidi Bou Saïd (4)", de: "Karthago & Sidi Bou Saïd (4)", pl: "Kartagina i Sidi Bou Saïd (4)" }
+            { base: 'image19', label: { fr: 'Quad Côte', en: 'Coast Quad', de: 'Küsten-Quad', pl: 'Quad Wybrzeże' } },
+            { base: 'image12', label: { fr: 'Quad Forêt', en: 'Forest Quad', de: 'Wald-Quad', pl: 'Quad Las' } },
+            { base: 'image14', label: { fr: 'Équitation', en: 'Horse Riding', de: 'Reiten', pl: 'Jazda konna' } },
+            { base: 'image4',  label: { fr: 'Dromadaire', en: 'Camel Ride', de: 'Kamelritt', pl: 'Wielbłąd' } },
+            { base: 'image9',  label: { fr: 'Lagune', en: 'Lagoon', de: 'Lagune', pl: 'Laguna' } },
+            { base: 'image2',  label: { fr: 'Ferme Locale', en: 'Local Farm', de: 'Lokale Farm', pl: 'Farma' } },
+            { base: 'image27', label: { fr: 'El Jem', en: 'El Jem', de: 'El Jem', pl: 'El Jem' } },
+            { base: 'image26', label: { fr: 'Sidi Bou Saïd', en: 'Sidi Bou Said', de: 'Sidi Bou Said', pl: 'Sidi Bou Said' } }
         ];
 
-        const reviewsData = {
-            fr: [
-                { text: "Superbe sortie en quad dans la forêt de Kalaa Kebira près de Sousse ! Guide très pro et accueil chaleureux.", author: "Sophie & Laurent", origin: "Lyon, France" },
-                { text: "La balade à dos de chameau et le pain tabouna chaud à la ferme resteront notre plus beau souvenir à Sousse.", author: "Karim M.", origin: "Bruxelles, Belgique" },
-                { text: "Coucher de soleil magique à cheval sur la plage de Sousse. Transfert ponctuel depuis notre hôtel à Port El Kantaoui.", author: "Camille L.", origin: "Genève, Suisse" }
-            ],
-            en: [
-                { text: "Amazing quad ride through Kalaa Kebira forest near Sousse! Very professional guide and warm hospitality.", author: "James & Sarah", origin: "London, UK" },
-                { text: "The camel ride and fresh tabouna bread tasting at the local farm were the highlight of our Sousse holiday!", author: "Mark D.", origin: "Dublin, Ireland" },
-                { text: "Magical sunset horseback ride on Sousse beach. Prompt pickup from our hotel in Port El Kantaoui.", author: "Emma R.", origin: "Manchester, UK" }
-            ],
-            de: [
-                { text: "Toller Quad-Ausflug durch den Wald von Kalaa Kebira bei Sousse! Sehr professioneller Guide und herzlicher Empfang.", author: "Thomas & Julia", origin: "München, Deutschland" },
-                { text: "Der Kamelritt und die Verkostung von warmem Tabouna-Brot auf dem Bauernhof waren unser schönstes Urlaubserlebnis in Sousse.", author: "Katrin S.", origin: "Berlin, Deutschland" },
-                { text: "Traumhafter Ausritt bei Sonnenuntergang am Strand von Sousse. Pünktliche Abholung in Port El Kantaoui.", author: "Stefan W.", origin: "Wien, Österreich" }
-            ],
-            pl: [
-                { text: "Świetna wycieczka quadami po lesie Kalaa Kebira koło Sousse! Bardzo profesjonalny przewodnik i ciepłe przyjęcie.", author: "Anna & Piotr", origin: "Warszawa, Polska" },
-                { text: "Przejażdżka na wielbłądzie i degustacja ciepłego chleba tabouna na farmie to nasze najlepsze wspomnienie z Sousse.", author: "Magdalena K.", origin: "Kraków, Polska" },
-                { text: "Magiczny zachód słońca na plaży w Sousse. Punktualny odbiór z naszego hotelu w Port El Kantaoui.", author: "Tomasz W.", origin: "Wrocław, Polska" }
-            ]
-        };
+        const reviews = [
+            { name: "Sophie L.", stars: 5, text: { fr: "Super sortie en quad et accueil au top ! Merci à toute l'équipe.", en: "Amazing quad trip and great welcome! Thanks to the whole team.", de: "Tolle Quad-Tour und super Empfang! Danke an das ganze Team.", pl: "Super wyprawa quadem i świetne przyjęcie! Dziękujemy całemu zespołowi." } },
+            { name: "Thomas M.", stars: 5, text: { fr: "Le catamaran au large de Port El Kantaoui était magique, on a vu les dauphins !", en: "The catamaran trip off Port El Kantaoui was magical, we saw dolphins!", de: "Der Katamaran-Ausflug vor Port El Kantaoui war magisch, wir haben Delfine gesehen!", pl: "Rejs katamaranem z Port El Kantaoui był magiczny, widzieliśmy delfiny!" } },
+            { name: "Anna K.", stars: 5, text: { fr: "Journée incroyable à El Jem et Sidi Bou Saïd. Organisation parfaite via WhatsApp.", en: "Incredible day in El Jem and Sidi Bou Said. Perfect organization via WhatsApp.", de: "Unglaublicher Tag in El Jem und Sidi Bou Said. Perfekte Organisation per WhatsApp.", pl: "Niesamowity dzień w El Jem i Sidi Bou Said. Perfekcyjna organizacja przez WhatsApp." } }
+        ];
 
-        const faqData = {
-            fr: [
-                { q: "La prise en charge à l'hôtel est-elle incluse ?", a: "Oui, nous venons vous chercher et vous ramenons gratuitement à votre hôtel à Sousse, Port El Kantaoui et Hammam Sousse." },
-                { q: "Faut-il un permis de conduire pour le quad ?", a: "Non, aucun permis n'est requis pour nos excursions encadrées. Un briefing de sécurité complet est effectué avant le départ." },
-                { q: "Comment se passe le paiement ?", a: "Aucun paiement en ligne requis. Vous réglez directement le jour de l'excursion en espèces (EUR ou TND)." }
-            ],
-            en: [
-                { q: "Is hotel pickup included?", a: "Yes, free round-trip transfer is included from all hotels in Sousse, Port El Kantaoui, and Hammam Sousse." },
-                { q: "Do I need a driver's license for quad biking?", a: "No license is required for our guided tours. A full safety briefing and practice session are provided before departure." },
-                { q: "How do I pay?", a: "No online prepayment needed. You pay in cash (EUR or TND) directly on the day of the excursion." }
-            ],
-            de: [
-                { q: "Ist die Hotelabholung inklusive?", a: "Ja, die kostenlose Hin- und Rückfahrt ab allen Hotels in Sousse, Port El Kantaoui und Hammam Sousse ist inbegriffen." },
-                { q: "Brauche ich einen Führerschein für das Quad?", a: "Nein, für unsere geführten Touren ist kein Führerschein erforderlich. Vor dem Start gibt es eine ausführliche Einweisung." },
-                { q: "Wie bezahle ich?", a: "Keine Online-Vorauszahlung nötig. Sie bezahlen direkt am Tag des Ausflugs in bar (EUR oder TND)." }
-            ],
-            pl: [
-                { q: "Czy odbiór z hotelu jest wliczony w cenę?", a: "Tak, bezpłatny transfer w obie strony obejmuje wszystkie hotele w Sousse, Port El Kantaoui i Hammam Sousse." },
-                { q: "Czy potrzebuję prawa jazdy do jazdy quadem?", a: "Nie, prawo jazdy nie jest wymagane na naszych wycieczkach z przewodnikiem. Przed startem odbywa się pełny instruktaż." },
-                { q: "Jak wygląda płatność?", a: "Nie wymagamy przedpłaty online. Płacisz gotówką (EUR lub TND) bezpośrednio w dniu wycieczki." }
-            ]
-        };
-
-        // Initialisation
-        document.addEventListener('DOMContentLoaded', () => {
-            setupFilters();
-            setupMobileMenu();
-            setupBookingForm();
-
-            const dateInput = document.getElementById('book-date');
-            if (dateInput) {
-                const today = new Date().toISOString().split('T')[0];
-                dateInput.min = today;
-                dateInput.value = today;
+        const faqs = [
+            {
+                q: { fr: "Comment réserver ?", en: "How to book?", de: "Wie bucht man?", pl: "Jak zarezerwować?" },
+                a: { fr: "Choisissez votre excursion ci-dessus, remplissez le formulaire et envoyez le message sur WhatsApp (+216 20 910 674).", en: "Choose your excursion above, fill in the form and send the message on WhatsApp (+216 20 910 674).", de: "Wählen Sie Ihren Ausflug, füllen Sie das Formular aus und senden Sie die Nachricht per WhatsApp (+216 20 910 674).", pl: "Wybierz wycieczkę powyżej, wypełnij formularz i wyślij wiadomość na WhatsApp (+216 20 910 674)." }
+            },
+            {
+                q: { fr: "Le transfert depuis l'hôtel est-il inclus ?", en: "Is hotel transfer included?", de: "Ist der Hoteltransfer inklusive?", pl: "Czy transfer z hotelu jest wliczony?" },
+                a: { fr: "Oui, nous organisons la prise en charge depuis votre hôtel à Sousse et Port El Kantaoui.", en: "Yes, we arrange pick-up from your hotel in Sousse and Port El Kantaoui.", de: "Ja, wir organisieren die Abholung von Ihrem Hotel in Sousse und Port El Kantaoui.", pl: "Tak, organizujemy odbiór z Twojego hotelu w Sousse i Port El Kantaoui." }
             }
+        ];
 
-            setLanguage('fr');
-        });
+        function renderExcursions() {
+            const grid = document.getElementById('excursions-grid');
+            const filtered = currentFilter === 'all' ? excursions : excursions.filter(e => e.category === currentFilter);
+            const t = i18n[currentLang];
 
-        // Changement dynamique de langue (100% du site)
+            grid.innerHTML = filtered.map(ex => {
+                const info = ex[currentLang];
+                return `
+                    <article class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition flex flex-col border border-orange-50">
+                        <div class="relative h-56 bg-slate-200 overflow-hidden">
+                            <img src="${ex.image}" data-base="${ex.base}" onerror="handleImageFallback(this, '${ex.fallback}')" alt="${info.title}" class="w-full h-full object-cover">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 text-navy text-xs font-bold shadow">${info.badge}</span>
+                            <span class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-navy/90 text-white text-xs font-semibold">${info.duration}</span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col">
+                            <p class="text-xs font-semibold text-terracotta mb-1">📍 ${info.location}</p>
+                            <h3 class="text-lg font-bold text-navy leading-snug mb-2">${info.title}</h3>
+                            <p class="text-sm text-slate-600 mb-4 flex-1">${info.desc}</p>
+                            <div class="flex flex-wrap gap-1.5 mb-4">
+                                ${info.included.map(tag => `<span class="text-[11px] px-2.5 py-1 rounded-full bg-sand text-navy font-medium">${tag}</span>`).join('')}
+                            </div>
+                            <div class="flex items-center justify-between pt-3 border-t border-slate-100">
+                                <div>
+                                    <span class="block text-[11px] text-slate-500">${t.from_price}</span>
+                                    <span class="text-xl font-extrabold text-ocean">${ex.priceEur} €</span>
+                                </div>
+                                <button type="button" onclick="selectForBooking('${ex.id}')" class="px-5 py-2.5 rounded-xl bg-terracotta hover:bg-orange-600 text-white text-sm font-semibold transition">
+                                    ${t.btn_book}
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                const active = btn.getAttribute('data-filter') === currentFilter;
+                btn.className = active
+                    ? 'filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition bg-ocean text-white shadow'
+                    : 'filter-btn px-5 py-2.5 rounded-full text-sm font-semibold transition bg-white text-navy border border-slate-200 hover:border-ocean';
+            });
+        }
+
+        function renderGallery() {
+            const grid = document.getElementById('gallery-grid');
+            grid.innerHTML = galleryItems.map(item => `
+                <div class="relative rounded-xl overflow-hidden aspect-[4/3] bg-slate-200 group">
+                    <img src="${item.base}.avif" data-base="${item.base}" onerror="handleImageFallback(this, 'https://placehold.co/600x450/0A2540/FFFFFF?text=${encodeURIComponent(item.label[currentLang])}')" alt="${item.label[currentLang]}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-3">
+                        <span class="text-white text-xs font-semibold">${item.label[currentLang]}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderReviews() {
+            const grid = document.getElementById('reviews-grid');
+            grid.innerHTML = reviews.map(r => `
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-orange-50">
+                    <div class="text-amber-400 text-sm mb-2">${'★'.repeat(r.stars)}</div>
+                    <p class="text-slate-700 text-sm mb-4">"${r.text[currentLang]}"</p>
+                    <p class="font-bold text-navy text-sm">${r.name}</p>
+                </div>
+            `).join('');
+        }
+
+        function renderFaq() {
+            const list = document.getElementById('faq-list');
+            list.innerHTML = faqs.map(f => `
+                <details class="bg-sand rounded-xl p-5 border border-orange-100">
+                    <summary class="font-bold text-navy cursor-pointer">${f.q[currentLang]}</summary>
+                    <p class="mt-2 text-sm text-slate-600">${f.a[currentLang]}</p>
+                </details>
+            `).join('');
+        }
+
+        function populateActivitySelect() {
+            const select = document.getElementById('book-activity');
+            const prev = select.value;
+            select.innerHTML = excursions.map(ex => `<option value="${ex.id}">${ex[currentLang].title} (${ex.priceEur} €+)</option>`).join('');
+            if (prev && excursions.some(e => e.id === prev)) select.value = prev;
+        }
+
+        function calculateTotal() {
+            const id = document.getElementById('book-activity').value;
+            const guests = Math.max(1, parseInt(document.getElementById('book-guests').value || '1', 10));
+            const ex = excursions.find(e => e.id === id) || excursions[0];
+            document.getElementById('book-total').textContent = `${ex.priceEur * guests} €`;
+        }
+
+        function filterExcursions(category) {
+            currentFilter = category;
+            renderExcursions();
+        }
+
+        function selectForBooking(id) {
+            document.getElementById('book-activity').value = id;
+            calculateTotal();
+            document.getElementById('reserver').scrollIntoView({ behavior: 'smooth' });
+        }
+
         function setLanguage(lang) {
             currentLang = lang;
             document.documentElement.lang = lang;
 
-            // Mettre à jour les boutons FR | EN | DE
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.dataset.lang === lang);
-            });
-
-            // Traduire tous les éléments data-i18n
             document.querySelectorAll('[data-i18n]').forEach(el => {
                 const key = el.getAttribute('data-i18n');
-                if (i18n[lang][key]) {
-                    el.innerHTML = i18n[lang][key];
+                if (i18n[lang] && i18n[lang][key]) {
+                    el.textContent = i18n[lang][key];
                 }
             });
 
-            // Re-rendre les sections dynamiques dans la langue choisie
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                const active = btn.getAttribute('data-lang') === lang;
+                btn.className = active
+                    ? 'lang-btn px-2.5 py-1 rounded-full transition bg-terracotta text-white'
+                    : 'lang-btn px-2.5 py-1 rounded-full transition text-navy hover:bg-orange-100';
+            });
+
             renderExcursions();
             renderGallery();
             renderReviews();
@@ -1302,265 +909,36 @@
             calculateTotal();
         }
 
-        function handleImageFallback(img, src, fallback) {
-            const base = src.replace(/\.[^/.]+$/, '');
-            const exts = ['.avif', '.jpg', '.jpeg', '.png', '.JPG', '.JPEG', '.PNG'];
-            const currentStep = parseInt(img.dataset.extStep || '0', 10);
-            if (currentStep < exts.length) {
-                img.dataset.extStep = String(currentStep + 1);
-                img.src = base + exts[currentStep];
-                return;
-            }
-            img.onerror = null;
-            img.src = fallback;
-        }
-
-        function renderExcursions() {
-            const grid = document.getElementById('excursions-grid');
-            if (!grid) return;
-            const dict = i18n[currentLang];
-            const filtered = selectedCategory === 'all'
-                ? excursions
-                : excursions.filter(exc => exc.category === selectedCategory);
-
-            grid.innerHTML = filtered.map(exc => {
-                const data = exc[currentLang];
-                return `
-                <article class="bg-white rounded-3xl overflow-hidden shadow-md border border-sand-dark/40 flex flex-col card-hover">
-                    <div class="relative h-56 overflow-hidden bg-sand">
-                        <img src="${exc.image}" onerror="handleImageFallback(this, '${exc.image}', '${exc.fallback}')" alt="${data.title}" loading="lazy" class="w-full h-full object-cover">
-                        <span class="absolute top-4 left-4 bg-terracotta text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow-md">${data.badge}</span>
-                        <span class="absolute bottom-3 right-3 bg-turquoise-dark/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full flex items-center gap-1.5">
-                            <i class="fa-regular fa-clock"></i> ${data.duration}
-                        </span>
-                    </div>
-                    <div class="p-6 flex-1 flex flex-col">
-                        <p class="text-xs font-semibold text-turquoise uppercase tracking-wider mb-1.5 flex items-center gap-1.5">
-                            <i class="fa-solid fa-location-dot text-terracotta"></i> ${data.location}
-                        </p>
-                        <h3 class="font-serif text-xl font-bold text-slate-800 mb-2 leading-snug">${data.title}</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed mb-4 flex-1">${data.desc}</p>
-                        <div class="flex flex-wrap gap-2 mb-5">
-                            ${data.included.map(item => `<span class="text-xs bg-sand-light text-slate-700 border border-sand-dark/40 px-2.5 py-1 rounded-full"><i class="fa-solid fa-check text-green-600 mr-1"></i>${item}</span>`).join('')}
-                        </div>
-                        <div class="pt-4 border-t border-sand-dark/30 flex items-center justify-between">
-                            <div>
-                                <span class="text-[11px] text-slate-500 block uppercase tracking-wider">${dict.card_from}</span>
-                                <span class="text-2xl font-bold text-terracotta">${exc.priceEur} €</span>
-                                <span class="text-xs text-slate-500">${dict.card_per_person}</span>
-                            </div>
-                            <button type="button" onclick="openReservationModal('${exc.id}')" class="bg-turquoise hover:bg-turquoise-dark text-white font-semibold px-5 py-2.5 rounded-full text-sm shadow-sm transition-all flex items-center gap-2">
-                                <i class="fa-regular fa-calendar-check"></i> ${dict.btn_book}
-                            </button>
-                        </div>
-                    </div>
-                </article>
-                `;
-            }).join('');
-        }
-
-        function renderGallery() {
-            const grid = document.getElementById('gallery-grid');
-            if (!grid) return;
-            grid.innerHTML = galleryItems.map((item, index) => {
-                const caption = item[currentLang];
-                const safeText = encodeURIComponent(caption).replace(/'/g, '%27');
-                const fallback = `https://placehold.co/600x450/0E6BA8/FFFFFF?text=${safeText}`;
-                return `
-                <button type="button" onclick="openLightbox(${index})" class="group relative aspect-[4/3] overflow-hidden rounded-2xl bg-sand border border-sand-dark/40 shadow-sm focus:outline-none focus:ring-2 focus:ring-terracotta">
-                    <img src="${item.src}" onerror="handleImageFallback(this, '${item.src}', '${fallback}')" alt="${caption}" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/75 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-3">
-                        <span class="text-white text-xs sm:text-sm font-medium text-left line-clamp-1">${caption}</span>
-                    </div>
-                    <span class="absolute top-2.5 right-2.5 w-8 h-8 rounded-full bg-white/85 text-turquoise-dark flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity shadow-sm">
-                        <i class="fa-solid fa-magnifying-glass-plus text-xs"></i>
-                    </span>
-                </button>
-                `;
-            }).join('');
-        }
-
-        function openLightbox(index) {
-            currentLightboxIndex = index;
-            updateLightboxContent();
-            const modal = document.getElementById('lightbox-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-            document.body.classList.add('overflow-hidden');
-        }
-
-        function closeLightbox() {
-            const modal = document.getElementById('lightbox-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-            document.body.classList.remove('overflow-hidden');
-        }
-
-        function changeLightbox(step) {
-            currentLightboxIndex = (currentLightboxIndex + step + galleryItems.length) % galleryItems.length;
-            updateLightboxContent();
-        }
-
-        function updateLightboxContent() {
-            const item = galleryItems[currentLightboxIndex];
-            const caption = item[currentLang];
-            const imgEl = document.getElementById('lightbox-img');
-            const fallback = `https://placehold.co/1000x700/094A75/FFFFFF?text=${encodeURIComponent(caption)}`;
-            imgEl.dataset.triedJpg = '0';
-            imgEl.onerror = () => handleImageFallback(imgEl, item.src, fallback);
-            imgEl.src = item.src;
-            imgEl.alt = caption;
-            document.getElementById('lightbox-caption').textContent = caption;
-            document.getElementById('lightbox-counter').textContent = `${currentLightboxIndex + 1} / ${galleryItems.length}`;
-        }
-
-        // Fermeture et navigation clavier pour la Lightbox
-        document.addEventListener('keydown', (e) => {
-            const modal = document.getElementById('lightbox-modal');
-            if (!modal || modal.classList.contains('hidden')) return;
-            if (e.key === 'Escape') closeLightbox();
-            if (e.key === 'ArrowRight') changeLightbox(1);
-            if (e.key === 'ArrowLeft') changeLightbox(-1);
+        // Menu mobile
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
         });
 
-        function renderReviews() {
-            const grid = document.getElementById('reviews-grid');
-            grid.innerHTML = reviewsData[currentLang].map(r => `
-                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-8 flex flex-col justify-between">
-                    <div>
-                        <div class="flex text-amber-400 mb-4 text-sm gap-1">
-                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                        </div>
-                        <p class="text-slate-100 italic leading-relaxed mb-6">"${r.text}"</p>
-                    </div>
-                    <div class="pt-4 border-t border-white/10">
-                        <p class="font-semibold text-white">${r.author}</p>
-                        <p class="text-xs text-sand">${r.origin}</p>
-                    </div>
-                </div>
-            `).join('');
-        }
+        // Envoi WhatsApp
+        document.getElementById('booking-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('book-name').value.trim();
+            const hotel = document.getElementById('book-hotel').value.trim();
+            const id = document.getElementById('book-activity').value;
+            const date = document.getElementById('book-date').value;
+            const guests = document.getElementById('book-guests').value;
+            const total = document.getElementById('book-total').textContent;
+            const ex = excursions.find(item => item.id === id);
 
-        function renderFaq() {
-            const container = document.getElementById('faq-container');
-            container.innerHTML = faqData[currentLang].map(item => `
-                <div class="bg-white rounded-2xl p-6 border border-sand-dark/40 shadow-sm">
-                    <h4 class="font-bold text-turquoise-dark mb-2 flex items-center gap-2">
-                        <i class="fa-solid fa-circle-question text-terracotta"></i> ${item.q}
-                    </h4>
-                    <p class="text-sm text-slate-600 leading-relaxed pl-6">${item.a}</p>
-                </div>
-            `).join('');
-        }
+            const msg = `Bonjour Sousse Horizon Excursions !\n` +
+                `• Excursion : ${ex[currentLang].title}\n` +
+                `• Date : ${date}\n` +
+                `• Nombre : ${guests}\n` +
+                `• Estimation : ${total}\n` +
+                `• Nom : ${name}\n` +
+                `• Hôtel : ${hotel}`;
 
-        function setupFilters() {
-            document.querySelectorAll('.cat-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    document.querySelectorAll('.cat-btn').forEach(b => {
-                        b.classList.remove('bg-turquoise', 'text-white', 'shadow-md');
-                        b.classList.add('bg-white', 'text-slate-700');
-                    });
-                    btn.classList.add('bg-turquoise', 'text-white', 'shadow-md');
-                    btn.classList.remove('bg-white', 'text-slate-700');
-                    selectedCategory = btn.dataset.category;
-                    renderExcursions();
-                });
-            });
-        }
+            window.open(`https://wa.me/${GUIDE_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
+        });
 
-        function setupMobileMenu() {
-            const btn = document.getElementById('mobile-menu-btn');
-            const menu = document.getElementById('mobile-menu');
-            btn.addEventListener('click', () => menu.classList.toggle('hidden'));
-            document.querySelectorAll('.mobile-link').forEach(link => {
-                link.addEventListener('click', () => menu.classList.add('hidden'));
-            });
-        }
-
-        function populateActivitySelect() {
-            const select = document.getElementById('book-activity');
-            const prevValue = select.value;
-            select.innerHTML = excursions.map(exc =>
-                `<option value="${exc.id}">${exc[currentLang].title} (${exc.priceEur} €)</option>`
-            ).join('');
-            if (prevValue) select.value = prevValue;
-        }
-
-        function calculateTotal() {
-            const activityId = document.getElementById('book-activity').value;
-            const adults = Math.max(1, parseInt(document.getElementById('book-adults').value) || 1);
-            const children = Math.max(0, parseInt(document.getElementById('book-children').value) || 0);
-            const exc = excursions.find(e => e.id === activityId) || excursions[0];
-
-            const totalEur = (adults * exc.priceEur) + (children * exc.priceEur * 0.5);
-            const totalTnd = Math.round(totalEur * EUR_TO_TND);
-
-            document.getElementById('price-eur').textContent = `${totalEur} €`;
-            document.getElementById('price-tnd').textContent = `≈ ${totalTnd} TND`;
-            return { exc, adults, children, totalEur, totalTnd };
-        }
-
-        function openReservationModal(activityId = null) {
-            document.getElementById('reservation-modal').classList.remove('hidden');
-            document.body.classList.add('overflow-hidden');
-            document.getElementById('booking-form-container').classList.remove('hidden');
-            document.getElementById('booking-confirmation').classList.add('hidden');
-            if (activityId) document.getElementById('book-activity').value = activityId;
-            calculateTotal();
-        }
-
-        function closeReservationModal() {
-            document.getElementById('reservation-modal').classList.add('hidden');
-            document.body.classList.remove('overflow-hidden');
-        }
-
-        function resetBookingForm() {
-            document.getElementById('booking-form-container').classList.remove('hidden');
-            document.getElementById('booking-confirmation').classList.add('hidden');
-        }
-
-        function setupBookingForm() {
-            ['book-activity', 'book-adults', 'book-children'].forEach(id => {
-                document.getElementById(id).addEventListener('change', calculateTotal);
-                document.getElementById(id).addEventListener('input', calculateTotal);
-            });
-
-            document.getElementById('booking-form').addEventListener('submit', (e) => {
-                e.preventDefault();
-                const dict = i18n[currentLang];
-                const { exc, adults, children, totalEur, totalTnd } = calculateTotal();
-                const title = exc[currentLang].title;
-                const date = document.getElementById('book-date').value;
-                const slotSelect = document.getElementById('book-slot');
-                const slotText = slotSelect.options[slotSelect.selectedIndex].text;
-                const name = document.getElementById('book-name').value;
-                const hotel = document.getElementById('book-hotel').value;
-
-                document.getElementById('summary-box').innerHTML = `
-                    <p><strong>${dict.wa_excursion} :</strong> ${title}</p>
-                    <p><strong>${dict.wa_date} :</strong> ${date}</p>
-                    <p><strong>${dict.wa_slot} :</strong> ${slotText}</p>
-                    <p><strong>${dict.wa_guests} :</strong> ${adults} ${dict.wa_adults}${children > 0 ? `, ${children} ${dict.wa_children}` : ''}</p>
-                    <p><strong>${dict.wa_total} :</strong> <span class="text-terracotta font-bold">${totalEur} € (≈ ${totalTnd} TND)</span></p>
-                    <hr class="border-sand-dark/40 my-2">
-                    <p><strong>${dict.wa_name} :</strong> ${name}</p>
-                    <p><strong>${dict.wa_hotel} :</strong> ${hotel}</p>
-                `;
-
-                const waText = `${dict.wa_greeting}\n\n` +
-                    `• *${dict.wa_excursion}:* ${title}\n` +
-                    `• *${dict.wa_date}:* ${date}\n` +
-                    `• *${dict.wa_slot}:* ${slotText}\n` +
-                    `• *${dict.wa_guests}:* ${adults} ${dict.wa_adults}${children > 0 ? `, ${children} ${dict.wa_children}` : ''}\n` +
-                    `• *${dict.wa_total}:* ${totalEur} € (≈ ${totalTnd} TND)\n` +
-                    `• *${dict.wa_name}:* ${name}\n` +
-                    `• *${dict.wa_hotel}:* ${hotel}`;
-
-                document.getElementById('whatsapp-send-btn').href = `https://wa.me/${GUIDE_WHATSAPP}?text=${encodeURIComponent(waText)}`;
-                document.getElementById('booking-form-container').classList.add('hidden');
-                document.getElementById('booking-confirmation').classList.remove('hidden');
-            });
-        }
+        // Initialisation
+        setLanguage('fr');
     </script>
 </body>
 </html>
+```
